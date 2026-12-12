@@ -1,0 +1,1001 @@
+Booking_ID,Booking_Date,Travel_Date,Customer_Age,Gender,Destination,Destination_Country,Travel_Type,Package_Type,Transport_Mode,Travelers,Hotel_Nights,Booking_Status,Payment_Method,Booking_Amount,Discount_Percent,Discount_Amount,Final_Amount,Customer_Rating
+TRV00095,2024-01-01,2024-05-04,28,Male,Dubai,UAE,International,Budget,Car,2,8,Cancelled,Net Banking,115712,0,0,115712,4.0
+TRV00896,2024-01-01,2024-02-27,65,Male,Kerala,India,Domestic,Adventure,Flight,5,6,Completed,UPI,86069,5,4303,81766,5.0
+TRV00650,2024-01-02,2024-04-05,45,Male,Mumbai,India,Domestic,Solo,Flight,4,14,Confirmed,Net Banking,166380,0,0,166380,3.0
+TRV00217,2024-01-03,2024-04-16,36,Male,Udaipur,India,Domestic,Family,Train,4,8,Completed,Debit Card,216935,20,43387,173548,5.0
+TRV00465,2024-01-03,2024-02-26,22,Male,Jaipur,India,Domestic,Couple,Train,6,6,Completed,Debit Card,122933,0,0,122933,4.0
+TRV00535,2024-01-04,2024-04-13,46,Female,Jaipur,India,Domestic,Adventure,Flight,4,1,Completed,Cash,110945,5,5547,105398,
+TRV00344,2024-01-05,2024-02-27,53,Male,Manali,India,Domestic,Solo,Bus,3,5,Completed,UPI,50689,10,5069,45620,5.0
+TRV00959,2024-01-06,2024-06-29,29,Female,Dubai,UAE,International,Family,Train,4,2,Completed,UPI,148780,15,22317,126463,5.0
+TRV00786,2024-01-07,2024-03-14,39,Female,Manali,India,Domestic,Solo,Flight,5,3,Completed,Net Banking,119025,10,11902,107123,4.0
+TRV00879,2024-01-11,2024-06-30,28,Male,Maldives,Maldives,International,Luxury,Train,4,2,Confirmed,UPI,317002,5,15850,301152,5.0
+TRV00870,2024-01-12,2024-02-16,38,Male,Goa,India,Domestic,Adventure,Flight,2,7,Completed,UPI,45395,10,4540,40855,5.0
+TRV00425,2024-01-13,2024-03-20,21,Female,London,United Kingdom,International,Luxury,Flight,3,7,Cancelled,Debit Card,485248,20,97050,388198,3.0
+TRV00383,2024-01-14,2024-03-13,33,Female,Dubai,UAE,International,Family,Flight,3,14,Confirmed,Credit Card,526526,0,0,526526,4.0
+TRV00644,2024-01-14,2024-03-15,43,Male,Udaipur,India,Domestic,Solo,Flight,6,11,Cancelled,Credit Card,183744,10,18374,165370,5.0
+TRV00976,2024-01-14,2024-01-22,42,Female,Jaipur,India,Domestic,Couple,Car,5,3,Completed,Credit Card,104184,15,15628,88556,5.0
+TRV00546,2024-01-15,2024-05-30,19,Male,Goa,India,Domestic,Budget,Flight,3,3,Completed,UPI,86371,0,0,86371,3.0
+TRV00072,2024-01-18,2024-07-14,36,Female,Thailand,Thailand,International,Adventure,Car,3,13,Completed,Debit Card,467835,20,93567,374268,5.0
+TRV00566,2024-01-21,2024-05-31,25,Male,Kerala,India,Domestic,Budget,Bus,5,2,Confirmed,UPI,120804,0,0,120804,1.0
+TRV00894,2024-01-23,2024-05-25,24,Female,Andaman,India,Domestic,Family,Car,6,12,Confirmed,Debit Card,182336,5,9117,173219,4.0
+TRV00890,2024-01-25,2024-07-15,65,Female,Goa,India,Domestic,Couple,Flight,3,10,Pending,Net Banking,113763,10,11376,102387,3.0
+TRV00489,2024-01-26,2024-03-05,28,Female,Kashmir,India,Domestic,Luxury,Flight,6,14,Completed,Credit Card,385870,0,0,385870,
+TRV00865,2024-01-27,2024-06-13,59,Male,Manali,India,Domestic,Family,Flight,3,6,Cancelled,UPI,97060,5,4853,92207,
+TRV00565,2024-01-29,2024-07-06,59,Female,Andaman,India,Domestic,Adventure,Train,1,9,Confirmed,Debit Card,20179,10,2018,18161,5.0
+TRV00624,2024-01-30,2024-03-20,48,Female,Andaman,India,Domestic,Family,Flight,5,2,Completed,Cash,238071,5,11904,226167,2.0
+TRV00168,2024-02-01,2024-05-14,60,Male,Maldives,Maldives,International,Adventure,Train,5,6,Completed,Debit Card,348994,10,34899,314095,5.0
+TRV00925,2024-02-01,2024-06-10,33,Male,Mumbai,India,Domestic,Solo,Bus,4,6,Completed,Credit Card,134136,10,13414,120722,
+TRV00918,2024-02-01,2024-06-13,44,Female,Udaipur,India,Domestic,Solo,Flight,1,11,Completed,UPI,41636,20,8327,33309,5.0
+TRV00421,2024-02-02,2024-04-06,54,Male,Kerala,India,Domestic,Luxury,Bus,2,2,Completed,Credit Card,86125,15,12919,73206,4.0
+TRV00433,2024-02-02,2024-05-22,50,Male,Singapore,Singapore,International,Family,Bus,4,14,Completed,UPI,328760,20,65752,263008,5.0
+TRV00891,2024-02-02,2024-07-19,63,Male,Udaipur,India,Domestic,Solo,Flight,6,12,Pending,Net Banking,230877,10,23088,207789,4.0
+TRV00862,2024-02-04,2024-02-28,43,Female,Bali,Indonesia,International,Luxury,Flight,6,14,Completed,Debit Card,609502,0,0,609502,4.0
+TRV00519,2024-02-06,2024-03-27,44,Male,Maldives,Maldives,International,Couple,Flight,3,3,Completed,UPI,180278,15,27042,153236,5.0
+TRV00402,2024-02-07,2024-07-20,56,Male,Kerala,India,Domestic,Luxury,Train,4,8,Confirmed,Credit Card,110432,15,16565,93867,4.0
+TRV00177,2024-02-07,2024-05-24,56,Male,Manali,India,Domestic,Adventure,Flight,1,14,Confirmed,Credit Card,55499,5,2775,52724,3.0
+TRV00574,2024-02-09,2024-04-25,64,Male,Dubai,UAE,International,Solo,Train,5,2,Pending,UPI,378080,15,56712,321368,4.0
+TRV00986,2024-02-09,2024-05-15,34,Male,Paris,France,International,Luxury,Train,5,4,Completed,Credit Card,960944,10,96094,864850,4.0
+TRV00943,2024-02-10,2024-05-25,50,Female,Jaipur,India,Domestic,Solo,Flight,2,2,Completed,Credit Card,26225,5,1311,24914,4.0
+TRV00914,2024-02-10,2024-03-05,24,Male,Goa,India,Domestic,Luxury,Bus,3,7,Completed,UPI,171472,15,25721,145751,1.0
+TRV00504,2024-02-11,2024-06-24,51,Male,Dubai,UAE,International,Budget,Flight,2,11,Completed,Net Banking,183622,10,18362,165260,5.0
+TRV00666,2024-02-11,2024-04-04,35,Male,Jaipur,India,Domestic,Family,Train,4,11,Pending,Credit Card,144325,0,0,144325,4.0
+TRV00324,2024-02-12,2024-04-11,19,Male,Dubai,UAE,International,Family,Car,2,7,Completed,UPI,108103,0,0,108103,3.0
+TRV00541,2024-02-12,2024-04-03,37,Female,Goa,India,Domestic,Budget,Train,1,1,Confirmed,Debit Card,25297,15,3795,21502,4.0
+TRV00311,2024-02-12,2024-04-27,59,Female,Manali,India,Domestic,Adventure,Car,2,2,Completed,Net Banking,79592,5,3980,75612,4.0
+TRV00581,2024-02-12,2024-07-03,45,Male,Jaipur,India,Domestic,Adventure,Car,3,11,Completed,Cash,59546,10,5955,53591,3.0
+TRV00989,2024-02-14,2024-03-29,20,Male,Udaipur,India,Domestic,Couple,Flight,3,1,Confirmed,Cash,106731,20,21346,85385,4.0
+TRV00961,2024-02-16,2024-05-16,24,Female,Kashmir,India,Domestic,Adventure,Flight,4,14,Completed,Net Banking,181960,5,9098,172862,5.0
+TRV00555,2024-02-17,2024-05-03,60,Male,Kashmir,India,Domestic,Couple,Train,1,13,Confirmed,Credit Card,63208,10,6321,56887,
+TRV00558,2024-02-17,2024-07-21,32,Female,Kerala,India,Domestic,Couple,Bus,6,4,Confirmed,Debit Card,180832,0,0,180832,3.0
+TRV00018,2024-02-18,2024-05-24,23,Female,Goa,India,Domestic,Couple,Train,2,12,Completed,Debit Card,125666,0,0,125666,3.0
+TRV00397,2024-02-18,2024-08-08,23,Male,Udaipur,India,Domestic,Couple,Flight,4,10,Confirmed,UPI,197794,10,19779,178015,4.0
+TRV00139,2024-02-18,2024-05-14,35,Other,Manali,India,Domestic,Adventure,Car,1,9,Cancelled,Debit Card,53325,10,5332,47993,4.0
+TRV00025,2024-02-18,2024-04-25,57,Male,Maldives,Maldives,International,Adventure,Car,4,8,Confirmed,UPI,296255,15,44438,251817,4.0
+TRV00592,2024-02-19,2024-04-07,25,Female,London,United Kingdom,International,Adventure,Flight,2,8,Confirmed,Credit Card,190432,10,19043,171389,4.0
+TRV00156,2024-02-22,2024-06-25,63,Female,Switzerland,Switzerland,International,Budget,Train,4,6,Confirmed,UPI,86688,20,17338,69350,3.0
+TRV00847,2024-02-22,2024-04-18,48,Female,Paris,France,International,Family,Flight,5,1,Completed,Debit Card,156370,20,31274,125096,3.0
+TRV00372,2024-02-22,2024-04-07,34,Male,Kerala,India,Domestic,Budget,Train,5,5,Pending,UPI,149336,5,7467,141869,4.0
+TRV00434,2024-02-23,2024-05-10,39,Male,Udaipur,India,Domestic,Adventure,Bus,3,3,Completed,Net Banking,104662,10,10466,94196,5.0
+TRV00080,2024-02-23,2024-08-12,63,Male,Kashmir,India,Domestic,Budget,Flight,4,7,Completed,Credit Card,141043,5,7052,133991,5.0
+TRV00694,2024-02-24,2024-06-18,42,Female,Goa,India,Domestic,Luxury,Flight,4,3,Confirmed,Cash,196454,0,0,196454,
+TRV00808,2024-02-25,2024-04-21,18,Male,Udaipur,India,Domestic,Budget,Flight,1,14,Completed,UPI,36528,10,3653,32875,3.0
+TRV00473,2024-02-28,2024-04-27,56,Female,Dubai,UAE,International,Family,Bus,5,11,Confirmed,UPI,229249,5,11462,217787,5.0
+TRV00928,2024-02-28,2024-04-08,24,Female,Bali,Indonesia,International,Budget,Flight,4,5,Cancelled,UPI,146288,5,7314,138974,3.0
+TRV00299,2024-03-01,2024-05-03,18,Male,Udaipur,India,Domestic,Budget,Flight,4,6,Completed,Debit Card,43606,5,2180,41426,4.0
+TRV00481,2024-03-02,2024-06-07,50,Male,Dubai,UAE,International,Solo,Flight,1,1,Pending,Credit Card,86114,0,0,86114,5.0
+TRV00445,2024-03-02,2024-03-14,29,Male,Udaipur,India,Domestic,Family,Flight,6,4,Completed,Debit Card,273784,10,27378,246406,5.0
+TRV00621,2024-03-03,2024-08-01,58,Male,Manali,India,Domestic,Adventure,Bus,6,3,Confirmed,UPI,201802,10,20180,181622,4.0
+TRV00151,2024-03-07,2024-04-29,27,Male,Jaipur,India,Domestic,Solo,Flight,5,11,Completed,Cash,214090,20,42818,171272,5.0
+TRV00599,2024-03-10,2024-06-13,40,Male,Udaipur,India,Domestic,Couple,Train,1,2,Completed,UPI,11240,15,1686,9554,5.0
+TRV00814,2024-03-12,2024-04-30,46,Female,Udaipur,India,Domestic,Solo,Flight,6,13,Completed,UPI,129121,0,0,129121,5.0
+TRV00249,2024-03-14,2024-05-21,62,Male,Singapore,Singapore,International,Family,Bus,4,9,Confirmed,UPI,442060,0,0,442060,4.0
+TRV00419,2024-03-15,2024-05-29,60,Female,Mumbai,India,Domestic,Budget,Flight,5,3,Completed,UPI,144956,10,14496,130460,5.0
+TRV00081,2024-03-18,2024-07-25,63,Male,Maldives,Maldives,International,Couple,Train,5,3,Completed,UPI,629443,10,62944,566499,4.0
+TRV00866,2024-03-19,2024-05-02,63,Male,Kashmir,India,Domestic,Adventure,Train,1,13,Confirmed,Net Banking,42571,10,4257,38314,4.0
+TRV00939,2024-03-19,2024-05-10,19,Female,Manali,India,Domestic,Solo,Bus,2,5,Confirmed,Net Banking,61316,5,3066,58250,5.0
+TRV00782,2024-03-20,2024-08-25,27,Male,Kerala,India,Domestic,Budget,Flight,5,4,Confirmed,Credit Card,149688,5,7484,142204,4.0
+TRV00451,2024-03-21,2024-04-12,42,Male,Thailand,Thailand,International,Luxury,Flight,1,10,Completed,Net Banking,171905,0,0,171905,3.0
+TRV00660,2024-03-23,2024-06-11,49,Female,Maldives,Maldives,International,Adventure,Car,4,14,Confirmed,Credit Card,336850,15,50528,286322,3.0
+TRV00540,2024-03-24,2024-07-27,25,Male,Maldives,Maldives,International,Luxury,Flight,2,1,Confirmed,Credit Card,250336,10,25034,225302,4.0
+TRV00187,2024-03-27,2024-05-08,31,Female,Mumbai,India,Domestic,Budget,Train,2,3,Confirmed,Cash,28066,0,0,28066,4.0
+TRV00256,2024-03-28,2024-08-27,20,Male,Manali,India,Domestic,Adventure,Train,6,14,Confirmed,Credit Card,174218,0,0,174218,2.0
+TRV00022,2024-03-28,2024-04-08,42,Male,Maldives,Maldives,International,Luxury,Train,2,11,Confirmed,Credit Card,342019,15,51303,290716,4.0
+TRV00490,2024-03-29,2024-07-24,30,Male,Andaman,India,Domestic,Couple,Car,1,13,Completed,Net Banking,57831,0,0,57831,4.0
+TRV00132,2024-03-31,2024-08-25,52,Male,Jaipur,India,Domestic,Budget,Flight,4,6,Confirmed,Credit Card,120054,5,6003,114051,3.0
+TRV00702,2024-03-31,2024-07-03,41,Male,Jaipur,India,Domestic,Couple,Train,3,13,Confirmed,UPI,88552,0,0,88552,4.0
+TRV00664,2024-04-01,2024-07-22,32,Female,Thailand,Thailand,International,Solo,Bus,1,10,Completed,Net Banking,86403,5,4320,82083,4.0
+TRV00241,2024-04-02,2024-06-09,60,Female,Dubai,UAE,International,Budget,Car,4,9,Confirmed,Net Banking,236918,0,0,236918,4.0
+TRV00842,2024-04-03,2024-08-01,43,Female,Dubai,UAE,International,Adventure,Train,6,5,Cancelled,Credit Card,869092,10,86909,782183,3.0
+TRV00965,2024-04-03,2024-08-04,61,Male,Kashmir,India,Domestic,Family,Flight,3,10,Pending,Debit Card,156775,10,15678,141097,4.0
+TRV00060,2024-04-04,2024-06-13,60,Male,Andaman,India,Domestic,Adventure,Car,3,13,Confirmed,Net Banking,168169,15,25225,142944,4.0
+TRV00215,2024-04-04,2024-09-25,39,Female,Dubai,UAE,International,Luxury,Train,4,5,Cancelled,UPI,342344,15,51352,290992,4.0
+TRV00544,2024-04-05,2024-09-23,36,Other,London,United Kingdom,International,Budget,Train,2,3,Completed,UPI,46230,15,6934,39296,4.0
+TRV00525,2024-04-06,2024-05-17,52,Female,Goa,India,Domestic,Luxury,Train,6,12,Confirmed,Debit Card,146463,20,29293,117170,4.0
+TRV00265,2024-04-06,2024-07-14,55,Male,Bali,Indonesia,International,Couple,Flight,1,2,Completed,Debit Card,148344,0,0,148344,5.0
+TRV00471,2024-04-07,2024-08-29,61,Male,Bali,Indonesia,International,Budget,Flight,2,8,Confirmed,Net Banking,117922,0,0,117922,4.0
+TRV00375,2024-04-07,2024-08-20,24,Female,Kashmir,India,Domestic,Luxury,Flight,3,11,Confirmed,UPI,173879,5,8694,165185,4.0
+TRV00734,2024-04-08,2024-09-03,62,Other,Dubai,UAE,International,Solo,Car,4,10,Completed,Debit Card,157721,10,15772,141949,4.0
+TRV00467,2024-04-09,2024-08-09,56,Female,Bali,Indonesia,International,Adventure,Train,2,2,Completed,Cash,71678,0,0,71678,4.0
+TRV00580,2024-04-09,2024-06-10,32,Female,Goa,India,Domestic,Family,Bus,5,5,Confirmed,Credit Card,244522,0,0,244522,1.0
+TRV00480,2024-04-12,2024-05-12,62,Female,Manali,India,Domestic,Couple,Flight,5,9,Confirmed,Debit Card,181694,15,27254,154440,4.0
+TRV00284,2024-04-12,2024-04-20,62,Female,London,United Kingdom,International,Couple,Flight,2,9,Completed,UPI,304803,10,30480,274323,4.0
+TRV00088,2024-04-16,2024-06-03,29,Female,Bali,Indonesia,International,Adventure,Flight,5,7,Completed,Debit Card,521644,5,26082,495562,5.0
+TRV00765,2024-04-16,2024-07-09,38,Male,Andaman,India,Domestic,Solo,Flight,4,5,Completed,UPI,72136,10,7214,64922,3.0
+TRV00536,2024-04-16,2024-05-07,56,Male,Jaipur,India,Domestic,Adventure,Train,2,10,Completed,Debit Card,52082,10,5208,46874,4.0
+TRV00437,2024-04-17,2024-06-18,48,Female,Kashmir,India,Domestic,Couple,Flight,6,4,Pending,UPI,137177,0,0,137177,3.0
+TRV00410,2024-04-17,2024-10-10,18,Female,Bali,Indonesia,International,Solo,Flight,6,5,Confirmed,UPI,583150,10,58315,524835,4.0
+TRV00834,2024-04-17,2024-05-05,59,Male,Manali,India,Domestic,Adventure,Flight,3,12,Completed,Credit Card,88271,15,13241,75030,4.0
+TRV00359,2024-04-18,2024-05-27,23,Male,Thailand,Thailand,International,Family,Flight,4,2,Completed,Credit Card,318723,0,0,318723,5.0
+TRV00611,2024-04-19,2024-08-12,50,Male,Kerala,India,Domestic,Luxury,Train,1,10,Completed,UPI,44074,15,6611,37463,4.0
+TRV00342,2024-04-19,2024-07-25,46,Male,Dubai,UAE,International,Couple,Flight,3,10,Confirmed,Debit Card,525863,0,0,525863,5.0
+TRV00707,2024-04-19,2024-09-10,54,Female,Mumbai,India,Domestic,Family,Flight,6,11,Completed,Credit Card,262333,5,13117,249216,5.0
+TRV00483,2024-04-20,2024-09-17,24,Male,Jaipur,India,Domestic,Adventure,Flight,2,5,Pending,UPI,44988,15,6748,38240,5.0
+TRV00454,2024-04-21,2024-06-22,45,Female,Mumbai,India,Domestic,Solo,Train,2,10,Confirmed,UPI,60140,10,6014,54126,3.0
+TRV00923,2024-04-22,2024-06-14,40,Male,Paris,France,International,Solo,Flight,4,5,Completed,UPI,347276,10,34728,312548,
+TRV00147,2024-04-22,2024-05-19,33,Female,Manali,India,Domestic,Budget,Flight,3,4,Confirmed,Debit Card,76570,0,0,76570,3.0
+TRV00315,2024-04-22,2024-10-08,37,Male,Kashmir,India,Domestic,Solo,Bus,4,3,Confirmed,Debit Card,67270,10,6727,60543,5.0
+TRV00733,2024-04-23,2024-06-28,62,Male,Udaipur,India,Domestic,Adventure,Flight,3,2,Completed,UPI,39000,10,3900,35100,3.0
+TRV00926,2024-04-25,2024-09-09,45,Male,Singapore,Singapore,International,Solo,Bus,5,10,Completed,UPI,526200,5,26310,499890,
+TRV00242,2024-04-26,2024-08-03,43,Male,Goa,India,Domestic,Budget,Train,6,2,Cancelled,UPI,115963,15,17394,98569,1.0
+TRV00078,2024-04-26,2024-08-18,58,Male,Mumbai,India,Domestic,Budget,Bus,4,4,Cancelled,Cash,55680,0,0,55680,
+TRV00349,2024-04-29,2024-09-25,64,Female,Goa,India,Domestic,Couple,Flight,4,12,Confirmed,UPI,188002,0,0,188002,5.0
+TRV00868,2024-05-03,2024-10-04,42,Female,Goa,India,Domestic,Solo,Flight,3,11,Completed,Credit Card,124547,5,6227,118320,5.0
+TRV00496,2024-05-03,2024-09-04,61,Female,Mumbai,India,Domestic,Solo,Train,2,12,Completed,Cash,41461,15,6219,35242,3.0
+TRV00362,2024-05-04,2024-10-03,47,Female,Kerala,India,Domestic,Adventure,Bus,6,10,Pending,UPI,309518,15,46428,263090,3.0
+TRV00951,2024-05-05,2024-07-08,18,Male,Mumbai,India,Domestic,Couple,Flight,3,13,Cancelled,Credit Card,90812,15,13622,77190,5.0
+TRV00334,2024-05-06,2024-09-30,35,Female,Kashmir,India,Domestic,Adventure,Flight,2,14,Confirmed,Debit Card,62482,10,6248,56234,4.0
+TRV00793,2024-05-07,2024-06-21,41,Male,London,United Kingdom,International,Budget,Flight,3,7,Completed,UPI,83374,15,12506,70868,4.0
+TRV00411,2024-05-09,2024-06-05,50,Male,Andaman,India,Domestic,Adventure,Bus,4,3,Confirmed,UPI,74765,0,0,74765,2.0
+TRV00084,2024-05-10,2024-07-14,37,Female,Andaman,India,Domestic,Budget,Flight,1,9,Completed,Credit Card,18758,0,0,18758,4.0
+TRV00343,2024-05-10,2024-10-07,41,Male,Dubai,UAE,International,Budget,Flight,4,3,Cancelled,Credit Card,157747,10,15775,141972,3.0
+TRV00788,2024-05-11,2024-07-31,29,Other,Udaipur,India,Domestic,Family,Flight,2,9,Completed,UPI,60032,15,9005,51027,3.0
+TRV00037,2024-05-12,2024-07-12,64,Female,Manali,India,Domestic,Couple,Flight,6,13,Confirmed,Credit Card,268001,15,40200,227801,4.0
+TRV00403,2024-05-13,2024-08-08,25,Male,Udaipur,India,Domestic,Solo,Flight,4,1,Completed,UPI,108534,0,0,108534,4.0
+TRV00396,2024-05-13,2024-08-14,59,Male,Mumbai,India,Domestic,Couple,Bus,2,2,Pending,Credit Card,44714,5,2236,42478,4.0
+TRV00463,2024-05-14,2024-07-29,58,Female,Kerala,India,Domestic,Solo,Flight,6,2,Completed,Cash,162571,20,32514,130057,5.0
+TRV00408,2024-05-14,2024-09-27,21,Female,Udaipur,India,Domestic,Family,Bus,3,1,Confirmed,Cash,31764,15,4765,26999,5.0
+TRV00984,2024-05-17,2024-06-27,50,Male,Udaipur,India,Domestic,Luxury,Train,2,6,Completed,UPI,102325,15,15349,86976,5.0
+TRV00093,2024-05-17,2024-06-21,37,Male,Bali,Indonesia,International,Adventure,Flight,6,11,Confirmed,UPI,824625,10,82462,742163,5.0
+TRV00550,2024-05-18,2024-11-05,50,Female,Udaipur,India,Domestic,Solo,Bus,1,3,Confirmed,Credit Card,16245,10,1624,14621,5.0
+TRV00117,2024-05-19,2024-07-15,53,Male,Kashmir,India,Domestic,Adventure,Train,4,9,Confirmed,Debit Card,87050,15,13058,73992,5.0
+TRV00511,2024-05-20,2024-09-25,22,Male,Andaman,India,Domestic,Adventure,Train,3,5,Cancelled,Credit Card,104659,15,15699,88960,3.0
+TRV00180,2024-05-21,2024-08-25,23,Female,London,United Kingdom,International,Adventure,Flight,1,3,Confirmed,UPI,92554,0,0,92554,1.0
+TRV00844,2024-05-21,2024-09-24,46,Male,Kerala,India,Domestic,Adventure,Bus,3,9,Pending,Net Banking,56494,15,8474,48020,5.0
+TRV00623,2024-05-22,2024-06-22,46,Male,Manali,India,Domestic,Adventure,Bus,2,12,Completed,UPI,82810,15,12422,70388,5.0
+TRV00626,2024-05-23,2024-10-14,59,Female,Bali,Indonesia,International,Budget,Flight,5,14,Confirmed,Credit Card,333784,5,16689,317095,4.0
+TRV00276,2024-05-23,2024-11-17,28,Female,Andaman,India,Domestic,Family,Flight,3,6,Cancelled,Cash,126604,0,0,126604,5.0
+TRV00030,2024-05-23,2024-09-26,44,Female,Udaipur,India,Domestic,Adventure,Flight,4,11,Cancelled,Credit Card,215025,10,21502,193523,4.0
+TRV00378,2024-05-23,2024-08-15,57,Female,Jaipur,India,Domestic,Budget,Train,1,7,Pending,UPI,36359,10,3636,32723,2.0
+TRV00561,2024-05-25,2024-07-06,24,Female,Paris,France,International,Luxury,Train,3,2,Completed,Debit Card,374762,0,0,374762,
+TRV00708,2024-05-26,2024-11-06,20,Male,Andaman,India,Domestic,Couple,Train,3,6,Pending,Credit Card,86746,20,17349,69397,5.0
+TRV00196,2024-05-26,2024-06-13,59,Female,Andaman,India,Domestic,Budget,Flight,3,10,Confirmed,Credit Card,54900,5,2745,52155,3.0
+TRV00338,2024-05-26,2024-10-30,18,Female,Bali,Indonesia,International,Luxury,Train,1,11,Completed,Credit Card,161835,5,8092,153743,4.0
+TRV00008,2024-05-28,2024-07-16,44,Female,Manali,India,Domestic,Luxury,Flight,2,5,Confirmed,UPI,96774,5,4839,91935,4.0
+TRV00927,2024-05-28,2024-06-25,65,Female,Kerala,India,Domestic,Couple,Flight,2,3,Completed,Cash,31846,15,4777,27069,5.0
+TRV00130,2024-05-30,2024-10-09,56,Male,Manali,India,Domestic,Family,Flight,1,2,Confirmed,Debit Card,47367,0,0,47367,4.0
+TRV00449,2024-05-31,2024-10-02,50,Male,Manali,India,Domestic,Budget,Train,6,4,Confirmed,Debit Card,73445,5,3672,69773,5.0
+TRV00013,2024-06-04,2024-06-24,41,Male,Paris,France,International,Solo,Flight,1,13,Confirmed,UPI,75603,10,7560,68043,4.0
+TRV00245,2024-06-06,2024-07-14,34,Male,Jaipur,India,Domestic,Budget,Train,1,13,Confirmed,UPI,41618,10,4162,37456,5.0
+TRV00443,2024-06-07,2024-07-15,23,Male,Dubai,UAE,International,Adventure,Flight,6,11,Confirmed,Credit Card,400958,15,60144,340814,5.0
+TRV00886,2024-06-08,2024-09-20,19,Female,Udaipur,India,Domestic,Budget,Flight,4,12,Completed,UPI,92646,15,13897,78749,5.0
+TRV00856,2024-06-08,2024-09-26,26,Male,Manali,India,Domestic,Luxury,Train,5,4,Completed,Net Banking,296918,0,0,296918,5.0
+TRV00171,2024-06-09,2024-10-20,57,Male,Andaman,India,Domestic,Budget,Flight,4,6,Pending,UPI,135123,5,6756,128367,3.0
+TRV00210,2024-06-10,2024-11-21,55,Female,Maldives,Maldives,International,Family,Flight,3,1,Completed,Credit Card,138109,5,6905,131204,4.0
+TRV00737,2024-06-10,2024-08-22,18,Male,Kashmir,India,Domestic,Budget,Flight,1,5,Confirmed,Credit Card,20787,20,4157,16630,4.0
+TRV00775,2024-06-11,2024-06-27,52,Female,Andaman,India,Domestic,Budget,Flight,3,7,Pending,Debit Card,75631,5,3782,71849,4.0
+TRV00154,2024-06-11,2024-08-03,59,Female,Mumbai,India,Domestic,Family,Train,4,3,Confirmed,Cash,43393,15,6509,36884,
+TRV00815,2024-06-11,2024-08-08,21,Male,Goa,India,Domestic,Family,Flight,3,11,Completed,Net Banking,143001,5,7150,135851,4.0
+TRV00941,2024-06-14,2024-11-20,54,Male,Manali,India,Domestic,Budget,Flight,1,9,Confirmed,Net Banking,27930,15,4190,23740,3.0
+TRV00829,2024-06-15,2024-07-12,32,Male,Andaman,India,Domestic,Couple,Train,1,4,Confirmed,UPI,27193,15,4079,23114,4.0
+TRV00436,2024-06-15,2024-09-12,31,Female,Andaman,India,Domestic,Luxury,Bus,4,9,Completed,Cash,261713,10,26171,235542,4.0
+TRV00464,2024-06-16,2024-07-26,63,Female,Switzerland,Switzerland,International,Luxury,Bus,6,6,Completed,Net Banking,821043,15,123156,697887,3.0
+TRV00150,2024-06-16,2024-08-24,50,Female,Dubai,UAE,International,Budget,Flight,3,6,Confirmed,UPI,92854,20,18571,74283,
+TRV00285,2024-06-18,2024-07-14,57,Male,Paris,France,International,Budget,Train,2,1,Confirmed,Credit Card,180838,0,0,180838,4.0
+TRV00423,2024-06-18,2024-12-02,53,Female,Kashmir,India,Domestic,Solo,Flight,1,2,Confirmed,Credit Card,14132,0,0,14132,5.0
+TRV00235,2024-06-18,2024-08-22,21,Female,Thailand,Thailand,International,Luxury,Bus,2,1,Confirmed,Net Banking,263965,10,26396,237569,4.0
+TRV00969,2024-06-19,2024-08-28,27,Female,Kashmir,India,Domestic,Family,Train,3,3,Confirmed,Credit Card,126804,5,6340,120464,5.0
+TRV00452,2024-06-20,2024-10-19,41,Male,Goa,India,Domestic,Family,Flight,4,14,Confirmed,UPI,218638,10,21864,196774,4.0
+TRV00772,2024-06-21,2024-07-31,27,Male,Manali,India,Domestic,Adventure,Flight,1,9,Completed,Net Banking,46050,10,4605,41445,2.0
+TRV00726,2024-06-22,2024-10-29,20,Female,Goa,India,Domestic,Couple,Train,5,7,Completed,Cash,199717,5,9986,189731,1.0
+TRV00531,2024-06-27,2024-09-18,28,Female,Paris,France,International,Family,Bus,3,4,Confirmed,Credit Card,335569,15,50335,285234,4.0
+TRV00913,2024-06-29,2024-07-29,60,Female,Manali,India,Domestic,Adventure,Train,6,3,Completed,UPI,71550,10,7155,64395,4.0
+TRV00192,2024-06-30,2024-09-23,52,Female,Manali,India,Domestic,Luxury,Bus,5,10,Completed,Net Banking,176234,0,0,176234,3.0
+TRV00881,2024-06-30,2024-09-03,41,Male,Maldives,Maldives,International,Budget,Bus,1,1,Confirmed,Cash,82060,5,4103,77957,3.0
+TRV00229,2024-06-30,2024-10-13,53,Female,Manali,India,Domestic,Budget,Flight,1,11,Confirmed,UPI,39347,5,1967,37380,5.0
+TRV00225,2024-07-01,2024-10-13,26,Female,Kerala,India,Domestic,Family,Train,1,1,Completed,UPI,31670,15,4750,26920,4.0
+TRV00420,2024-07-03,2024-08-25,25,Female,Kashmir,India,Domestic,Solo,Bus,5,13,Completed,Credit Card,134920,15,20238,114682,5.0
+TRV00430,2024-07-05,2024-11-09,22,Female,Paris,France,International,Family,Car,2,10,Pending,Net Banking,232780,0,0,232780,2.0
+TRV00938,2024-07-05,2024-08-27,38,Female,Udaipur,India,Domestic,Budget,Bus,5,9,Cancelled,Cash,139328,10,13933,125395,4.0
+TRV00778,2024-07-08,2024-09-29,56,Female,Kerala,India,Domestic,Adventure,Car,1,5,Completed,Credit Card,26586,0,0,26586,
+TRV00472,2024-07-09,2024-12-03,32,Male,Goa,India,Domestic,Adventure,Train,1,12,Completed,UPI,43151,10,4315,38836,5.0
+TRV00500,2024-07-09,2024-10-10,44,Female,London,United Kingdom,International,Luxury,Bus,4,12,Completed,Debit Card,611347,0,0,611347,2.0
+TRV00479,2024-07-10,2024-12-16,48,Male,Mumbai,India,Domestic,Couple,Flight,6,9,Confirmed,UPI,155738,0,0,155738,4.0
+TRV00228,2024-07-11,2024-11-29,54,Male,Dubai,UAE,International,Adventure,Car,5,10,Confirmed,UPI,431075,10,43108,387967,4.0
+TRV00159,2024-07-14,2024-08-01,34,Female,Mumbai,India,Domestic,Adventure,Flight,5,3,Completed,Credit Card,163356,0,0,163356,4.0
+TRV00042,2024-07-15,2024-12-21,30,Male,Bali,Indonesia,International,Luxury,Train,2,2,Confirmed,Net Banking,73942,10,7394,66548,
+TRV00973,2024-07-15,2024-09-26,42,Male,Manali,India,Domestic,Luxury,Flight,1,1,Cancelled,UPI,52703,15,7905,44798,4.0
+TRV00618,2024-07-15,2024-12-26,44,Female,Maldives,Maldives,International,Luxury,Flight,4,13,Cancelled,Net Banking,405666,0,0,405666,3.0
+TRV00097,2024-07-16,2024-10-25,29,Male,Mumbai,India,Domestic,Family,Train,5,11,Confirmed,UPI,189134,5,9457,179677,5.0
+TRV00163,2024-07-18,2025-01-02,58,Female,Mumbai,India,Domestic,Budget,Train,2,13,Completed,Cash,86518,15,12978,73540,4.0
+TRV00877,2024-07-19,2025-01-12,51,Male,Manali,India,Domestic,Family,Flight,6,13,Completed,Debit Card,201541,10,20154,181387,4.0
+TRV00813,2024-07-20,2024-08-26,55,Female,Manali,India,Domestic,Adventure,Flight,1,14,Confirmed,UPI,53031,10,5303,47728,4.0
+TRV00523,2024-07-25,2024-10-12,53,Male,Mumbai,India,Domestic,Luxury,Car,2,14,Completed,UPI,112741,0,0,112741,3.0
+TRV00346,2024-07-26,2024-09-07,55,Male,Mumbai,India,Domestic,Family,Bus,1,14,Completed,UPI,35422,15,5313,30109,3.0
+TRV00142,2024-07-27,2025-01-09,46,Female,Singapore,Singapore,International,Family,Flight,6,5,Completed,Cash,200066,5,10003,190063,3.0
+TRV00306,2024-07-27,2024-12-10,47,Female,Jaipur,India,Domestic,Couple,Flight,4,6,Completed,Credit Card,70453,15,10568,59885,4.0
+TRV00083,2024-07-28,2024-12-21,40,Male,Dubai,UAE,International,Budget,Bus,1,6,Completed,Debit Card,68913,0,0,68913,4.0
+TRV00575,2024-07-28,2024-12-02,35,Female,Mumbai,India,Domestic,Family,Car,6,3,Completed,Debit Card,230758,10,23076,207682,5.0
+TRV00302,2024-07-28,2024-12-27,22,Male,Dubai,UAE,International,Budget,Bus,5,7,Confirmed,Credit Card,300000,10,30000,270000,5.0
+TRV00279,2024-07-31,2024-09-18,30,Female,Goa,India,Domestic,Family,Flight,2,6,Completed,UPI,53639,0,0,53639,4.0
+TRV00312,2024-07-31,2024-11-16,18,Male,London,United Kingdom,International,Adventure,Flight,3,13,Completed,Debit Card,323216,0,0,323216,4.0
+TRV00323,2024-07-31,2024-12-09,37,Female,Mumbai,India,Domestic,Luxury,Train,1,10,Completed,UPI,64331,5,3217,61114,3.0
+TRV00731,2024-08-01,2024-08-08,32,Male,Thailand,Thailand,International,Budget,Train,6,10,Completed,Credit Card,283229,5,14161,269068,3.0
+TRV00820,2024-08-02,2024-10-04,64,Female,Andaman,India,Domestic,Luxury,Bus,5,4,Completed,Cash,235027,10,23503,211524,4.0
+TRV00092,2024-08-02,2024-11-10,24,Female,Manali,India,Domestic,Budget,Flight,3,5,Completed,UPI,101491,10,10149,91342,4.0
+TRV00822,2024-08-03,2024-10-12,38,Male,Goa,India,Domestic,Adventure,Bus,4,2,Confirmed,Cash,46485,10,4648,41837,3.0
+TRV00755,2024-08-03,2024-09-17,34,Male,Paris,France,International,Adventure,Flight,5,1,Confirmed,UPI,441612,10,44161,397451,
+TRV00507,2024-08-03,2024-08-14,21,Male,Goa,India,Domestic,Couple,Train,4,5,Cancelled,Credit Card,102781,10,10278,92503,2.0
+TRV00567,2024-08-05,2024-12-31,32,Male,Goa,India,Domestic,Adventure,Bus,5,12,Completed,Net Banking,269156,0,0,269156,5.0
+TRV00053,2024-08-05,2024-10-21,35,Female,Andaman,India,Domestic,Adventure,Flight,1,12,Confirmed,UPI,21568,10,2157,19411,
+TRV00047,2024-08-05,2024-10-18,27,Female,London,United Kingdom,International,Family,Bus,1,14,Completed,UPI,127303,0,0,127303,
+TRV00794,2024-08-06,2024-09-03,37,Female,Manali,India,Domestic,Couple,Flight,3,5,Completed,Credit Card,91991,5,4600,87391,3.0
+TRV00165,2024-08-06,2024-11-22,60,Male,Goa,India,Domestic,Family,Bus,1,13,Cancelled,Net Banking,42138,10,4214,37924,
+TRV00381,2024-08-08,2025-01-10,50,Male,Maldives,Maldives,International,Couple,Car,1,10,Confirmed,UPI,93539,5,4677,88862,4.0
+TRV00840,2024-08-08,2024-11-29,20,Male,Jaipur,India,Domestic,Luxury,Car,1,7,Confirmed,Cash,26223,0,0,26223,2.0
+TRV00684,2024-08-08,2024-08-27,23,Male,Jaipur,India,Domestic,Budget,Flight,2,4,Confirmed,Net Banking,32942,0,0,32942,4.0
+TRV00603,2024-08-10,2025-01-19,61,Male,Paris,France,International,Adventure,Train,2,2,Confirmed,Net Banking,256452,10,25645,230807,3.0
+TRV00703,2024-08-10,2025-02-02,39,Male,London,United Kingdom,International,Family,Train,6,12,Confirmed,Debit Card,398768,0,0,398768,4.0
+TRV00777,2024-08-11,2024-09-25,41,Male,Andaman,India,Domestic,Adventure,Car,2,9,Completed,Cash,45728,0,0,45728,4.0
+TRV00394,2024-08-12,2024-11-22,57,Female,Manali,India,Domestic,Adventure,Flight,6,2,Completed,UPI,135120,5,6756,128364,5.0
+TRV00485,2024-08-12,2025-01-04,45,Male,Bali,Indonesia,International,Family,Train,1,9,Completed,UPI,78577,0,0,78577,4.0
+TRV00327,2024-08-13,2024-10-06,26,Male,London,United Kingdom,International,Budget,Flight,6,9,Completed,Debit Card,225926,10,22593,203333,
+TRV00954,2024-08-13,2024-10-02,34,Female,Maldives,Maldives,International,Adventure,Flight,5,12,Completed,UPI,630750,10,63075,567675,5.0
+TRV00101,2024-08-15,2024-11-07,51,Female,Mumbai,India,Domestic,Luxury,Flight,2,1,Completed,UPI,110993,10,11099,99894,1.0
+TRV00385,2024-08-16,2024-09-10,23,Female,Goa,India,Domestic,Adventure,Flight,6,12,Confirmed,UPI,265230,20,53046,212184,4.0
+TRV00409,2024-08-17,2024-11-29,21,Male,Kerala,India,Domestic,Budget,Car,6,13,Confirmed,UPI,178973,5,8949,170024,3.0
+TRV00280,2024-08-18,2024-10-05,58,Female,Thailand,Thailand,International,Budget,Train,1,3,Cancelled,Cash,89962,10,8996,80966,3.0
+TRV00337,2024-08-18,2024-12-29,44,Female,Kashmir,India,Domestic,Couple,Flight,6,8,Confirmed,UPI,96820,15,14523,82297,2.0
+TRV00234,2024-08-21,2024-09-12,36,Other,Dubai,UAE,International,Adventure,Bus,4,3,Cancelled,Credit Card,601160,10,60116,541044,3.0
+TRV00431,2024-08-22,2024-08-29,30,Male,Mumbai,India,Domestic,Family,Flight,6,8,Confirmed,UPI,288742,5,14437,274305,4.0
+TRV00911,2024-08-28,2024-10-14,39,Male,Switzerland,Switzerland,International,Luxury,Bus,2,14,Completed,Credit Card,189182,10,18918,170264,5.0
+TRV00376,2024-09-01,2024-12-23,44,Male,London,United Kingdom,International,Adventure,Bus,5,10,Cancelled,Credit Card,729562,10,72956,656606,5.0
+TRV00358,2024-09-02,2025-01-28,40,Female,Goa,India,Domestic,Budget,Flight,1,14,Confirmed,UPI,33833,15,5075,28758,
+TRV00907,2024-09-04,2024-09-18,28,Female,Kashmir,India,Domestic,Family,Car,3,13,Confirmed,Cash,70335,0,0,70335,5.0
+TRV00011,2024-09-08,2025-01-06,55,Female,Manali,India,Domestic,Solo,Bus,1,2,Completed,Credit Card,22831,0,0,22831,4.0
+TRV00651,2024-09-08,2024-12-08,65,Female,Andaman,India,Domestic,Couple,Car,3,1,Confirmed,Credit Card,61350,10,6135,55215,3.0
+TRV00264,2024-09-09,2024-12-14,36,Female,Singapore,Singapore,International,Luxury,Bus,5,7,Completed,UPI,216380,15,32457,183923,4.0
+TRV00524,2024-09-11,2025-02-09,40,Male,Andaman,India,Domestic,Family,Bus,4,10,Completed,Net Banking,160736,10,16074,144662,3.0
+TRV00687,2024-09-13,2024-12-03,23,Male,Udaipur,India,Domestic,Budget,Flight,2,2,Confirmed,Credit Card,52053,0,0,52053,3.0
+TRV00560,2024-09-16,2024-12-20,33,Female,Goa,India,Domestic,Budget,Train,6,13,Pending,Debit Card,223238,0,0,223238,3.0
+TRV00748,2024-09-17,2024-12-01,32,Male,Mumbai,India,Domestic,Budget,Bus,4,10,Confirmed,Cash,97763,10,9776,87987,3.0
+TRV00380,2024-09-17,2024-10-29,49,Female,Goa,India,Domestic,Couple,Flight,6,11,Completed,Net Banking,267133,5,13357,253776,3.0
+TRV00527,2024-09-19,2024-11-09,36,Male,Goa,India,Domestic,Couple,Flight,1,14,Completed,Credit Card,47193,10,4719,42474,
+TRV00201,2024-09-19,2024-11-20,53,Female,Kerala,India,Domestic,Solo,Flight,2,1,Confirmed,Credit Card,60198,0,0,60198,3.0
+TRV00929,2024-09-19,2024-12-07,56,Male,Andaman,India,Domestic,Luxury,Flight,3,6,Pending,Cash,74971,5,3749,71222,2.0
+TRV00288,2024-09-22,2024-11-25,50,Female,London,United Kingdom,International,Budget,Flight,2,7,Completed,Debit Card,153312,15,22997,130315,
+TRV00538,2024-09-22,2025-02-03,54,Other,Dubai,UAE,International,Budget,Bus,3,8,Completed,Credit Card,86645,0,0,86645,3.0
+TRV00557,2024-09-22,2024-10-24,21,Male,Jaipur,India,Domestic,Luxury,Flight,3,9,Confirmed,Net Banking,85801,0,0,85801,1.0
+TRV00539,2024-09-25,2025-01-02,19,Male,London,United Kingdom,International,Family,Flight,1,3,Completed,UPI,40774,20,8155,32619,3.0
+TRV00967,2024-09-25,2024-11-24,30,Female,Andaman,India,Domestic,Family,Car,1,13,Completed,UPI,30782,20,6156,24626,4.0
+TRV00769,2024-09-26,2024-11-30,51,Female,Udaipur,India,Domestic,Family,Flight,4,9,Completed,Net Banking,70729,0,0,70729,
+TRV00640,2024-09-28,2024-12-03,62,Male,Andaman,India,Domestic,Family,Flight,3,11,Confirmed,UPI,95599,0,0,95599,5.0
+TRV00442,2024-09-28,2024-11-07,53,Female,Kerala,India,Domestic,Solo,Flight,6,7,Completed,Credit Card,111479,10,11148,100331,4.0
+TRV00858,2024-09-30,2024-12-17,47,Female,Kashmir,India,Domestic,Luxury,Car,2,9,Pending,Net Banking,56329,5,2816,53513,3.0
+TRV00155,2024-10-01,2025-02-01,26,Female,Thailand,Thailand,International,Family,Flight,2,7,Completed,UPI,84378,20,16876,67502,3.0
+TRV00620,2024-10-02,2025-01-20,46,Male,Singapore,Singapore,International,Budget,Flight,1,9,Cancelled,Cash,26731,0,0,26731,3.0
+TRV00494,2024-10-02,2024-10-10,60,Male,Dubai,UAE,International,Couple,Train,1,2,Confirmed,Debit Card,89360,10,8936,80424,4.0
+TRV00076,2024-10-03,2025-03-08,63,Male,Udaipur,India,Domestic,Luxury,Flight,2,9,Completed,UPI,79093,20,15819,63274,4.0
+TRV00761,2024-10-04,2024-12-10,23,Female,Andaman,India,Domestic,Budget,Train,3,12,Confirmed,UPI,80621,15,12093,68528,4.0
+TRV00475,2024-10-05,2024-12-21,49,Female,Kerala,India,Domestic,Budget,Flight,6,8,Completed,Credit Card,197333,0,0,197333,5.0
+TRV00807,2024-10-07,2024-10-15,63,Female,Dubai,UAE,International,Budget,Flight,6,5,Cancelled,Credit Card,229728,15,34459,195269,4.0
+TRV00435,2024-10-08,2025-03-12,19,Male,Maldives,Maldives,International,Family,Flight,3,1,Completed,UPI,240152,0,0,240152,1.0
+TRV00867,2024-10-09,2025-01-11,60,Female,Kashmir,India,Domestic,Solo,Flight,3,6,Pending,Cash,41731,15,6260,35471,3.0
+TRV00307,2024-10-10,2025-04-05,65,Male,Paris,France,International,Family,Car,4,13,Confirmed,UPI,374920,10,37492,337428,4.0
+TRV00191,2024-10-10,2024-11-29,55,Male,Kerala,India,Domestic,Budget,Car,6,9,Completed,UPI,116102,10,11610,104492,4.0
+TRV00723,2024-10-12,2025-01-16,61,Female,Mumbai,India,Domestic,Luxury,Train,5,5,Confirmed,UPI,258979,10,25898,233081,5.0
+TRV00806,2024-10-13,2025-01-15,53,Female,Maldives,Maldives,International,Budget,Train,2,10,Confirmed,Net Banking,115378,15,17307,98071,4.0
+TRV00417,2024-10-14,2025-02-16,45,Female,Kashmir,India,Domestic,Couple,Car,4,9,Completed,Debit Card,76811,5,3841,72970,5.0
+TRV00854,2024-10-14,2025-03-02,65,Female,Goa,India,Domestic,Luxury,Flight,5,6,Pending,UPI,290455,20,58091,232364,5.0
+TRV00233,2024-10-14,2024-12-17,60,Female,Udaipur,India,Domestic,Couple,Flight,6,8,Completed,UPI,319898,0,0,319898,5.0
+TRV00197,2024-10-16,2025-03-22,53,Female,Thailand,Thailand,International,Family,Flight,4,3,Pending,Net Banking,442760,20,88552,354208,5.0
+TRV00266,2024-10-16,2024-11-28,55,Male,Udaipur,India,Domestic,Budget,Flight,1,7,Completed,Credit Card,26875,0,0,26875,4.0
+TRV00036,2024-10-16,2025-01-06,53,Female,Mumbai,India,Domestic,Couple,Flight,2,11,Completed,UPI,62873,15,9431,53442,
+TRV00404,2024-10-17,2025-02-21,59,Male,Kashmir,India,Domestic,Budget,Flight,1,6,Confirmed,Debit Card,20515,0,0,20515,
+TRV00770,2024-10-19,2024-11-09,23,Male,Dubai,UAE,International,Family,Flight,4,6,Confirmed,Debit Card,548777,10,54878,493899,3.0
+TRV00268,2024-10-20,2025-03-26,58,Female,Andaman,India,Domestic,Family,Train,5,11,Completed,Credit Card,148782,10,14878,133904,5.0
+TRV00178,2024-10-20,2024-12-18,36,Female,Udaipur,India,Domestic,Budget,Train,6,2,Confirmed,Debit Card,139445,10,13944,125501,4.0
+TRV00162,2024-10-20,2025-03-01,28,Male,Switzerland,Switzerland,International,Budget,Bus,5,2,Confirmed,UPI,446228,15,66934,379294,5.0
+TRV00756,2024-10-20,2025-03-04,33,Male,Thailand,Thailand,International,Luxury,Train,6,1,Cancelled,UPI,882281,0,0,882281,5.0
+TRV00158,2024-10-21,2025-03-17,23,Male,Manali,India,Domestic,Budget,Bus,5,1,Confirmed,UPI,126796,5,6340,120456,4.0
+TRV00971,2024-10-21,2024-11-07,35,Male,Switzerland,Switzerland,International,Adventure,Flight,1,13,Completed,Net Banking,56789,0,0,56789,2.0
+TRV00297,2024-10-22,2025-01-16,64,Female,Bali,Indonesia,International,Solo,Bus,2,5,Confirmed,UPI,147844,20,29569,118275,5.0
+TRV00096,2024-10-23,2025-03-26,62,Male,Switzerland,Switzerland,International,Adventure,Bus,5,1,Completed,UPI,652538,10,65254,587284,4.0
+TRV00044,2024-10-23,2024-12-05,23,Male,Andaman,India,Domestic,Budget,Flight,4,6,Completed,Credit Card,61696,10,6170,55526,5.0
+TRV00194,2024-10-24,2025-02-08,48,Female,Goa,India,Domestic,Solo,Train,3,11,Completed,Credit Card,97553,0,0,97553,
+TRV00184,2024-10-26,2024-12-27,24,Female,Goa,India,Domestic,Adventure,Train,2,9,Confirmed,Credit Card,91670,15,13750,77920,5.0
+TRV00441,2024-10-26,2024-12-11,31,Male,Switzerland,Switzerland,International,Adventure,Bus,3,4,Confirmed,Credit Card,138679,10,13868,124811,
+TRV00898,2024-10-27,2025-01-16,41,Male,Udaipur,India,Domestic,Family,Flight,1,5,Confirmed,Credit Card,43766,10,4377,39389,5.0
+TRV00828,2024-10-27,2025-04-24,61,Male,Jaipur,India,Domestic,Couple,Bus,6,5,Completed,Net Banking,232946,5,11647,221299,4.0
+TRV00203,2024-10-27,2024-12-09,56,Female,Goa,India,Domestic,Luxury,Flight,3,1,Confirmed,UPI,173717,0,0,173717,3.0
+TRV00919,2024-10-28,2024-12-03,21,Male,Mumbai,India,Domestic,Couple,Bus,3,9,Confirmed,Debit Card,121163,10,12116,109047,4.0
+TRV00895,2024-10-28,2025-02-01,18,Male,Jaipur,India,Domestic,Adventure,Flight,1,6,Confirmed,UPI,40154,10,4015,36139,5.0
+TRV00114,2024-10-29,2025-04-06,49,Male,Jaipur,India,Domestic,Budget,Car,4,13,Completed,UPI,170467,15,25570,144897,
+TRV00699,2024-10-31,2025-03-06,26,Male,Manali,India,Domestic,Family,Flight,5,2,Confirmed,Credit Card,125360,10,12536,112824,5.0
+TRV00930,2024-11-01,2025-01-05,19,Male,Kashmir,India,Domestic,Couple,Flight,3,14,Completed,UPI,109187,10,10919,98268,3.0
+TRV00846,2024-11-01,2024-12-06,59,Male,Paris,France,International,Couple,Train,6,1,Completed,Net Banking,251237,0,0,251237,5.0
+TRV00259,2024-11-01,2024-12-11,60,Male,Udaipur,India,Domestic,Adventure,Flight,5,1,Completed,Credit Card,130519,10,13052,117467,5.0
+TRV00462,2024-11-01,2024-11-20,56,Male,Jaipur,India,Domestic,Budget,Flight,6,4,Completed,Cash,114744,0,0,114744,4.0
+TRV00604,2024-11-02,2025-01-03,54,Female,Singapore,Singapore,International,Solo,Flight,5,9,Completed,Cash,297094,10,29709,267385,5.0
+TRV00291,2024-11-04,2024-12-14,24,Female,Udaipur,India,Domestic,Couple,Bus,4,3,Confirmed,UPI,44226,15,6634,37592,5.0
+TRV00363,2024-11-05,2025-01-26,52,Female,Mumbai,India,Domestic,Family,Flight,4,3,Cancelled,UPI,173284,10,17328,155956,5.0
+TRV00227,2024-11-05,2025-03-06,18,Male,Udaipur,India,Domestic,Solo,Flight,1,10,Confirmed,Debit Card,30964,10,3096,27868,4.0
+TRV00543,2024-11-08,2025-04-12,20,Female,Paris,France,International,Family,Flight,1,9,Completed,Debit Card,164272,0,0,164272,4.0
+TRV00882,2024-11-09,2024-11-25,49,Female,Andaman,India,Domestic,Luxury,Train,4,2,Confirmed,Credit Card,213322,0,0,213322,2.0
+TRV00365,2024-11-10,2025-02-26,21,Male,Manali,India,Domestic,Couple,Flight,4,12,Confirmed,UPI,157834,10,15783,142051,4.0
+TRV00261,2024-11-12,2025-02-01,37,Female,Udaipur,India,Domestic,Couple,Car,5,10,Completed,Credit Card,161745,5,8087,153658,5.0
+TRV00637,2024-11-14,2024-12-19,48,Female,Maldives,Maldives,International,Luxury,Flight,6,10,Confirmed,UPI,554328,15,83149,471179,5.0
+TRV00439,2024-11-14,2024-12-31,40,Female,Manali,India,Domestic,Adventure,Train,4,14,Confirmed,UPI,129615,0,0,129615,3.0
+TRV00240,2024-11-15,2025-01-21,52,Female,Dubai,UAE,International,Couple,Flight,1,4,Completed,Credit Card,109598,15,16440,93158,4.0
+TRV00617,2024-11-15,2025-05-01,57,Female,Kerala,India,Domestic,Family,Car,5,12,Confirmed,Net Banking,253703,5,12685,241018,5.0
+TRV00892,2024-11-18,2025-04-24,23,Male,Goa,India,Domestic,Solo,Bus,6,5,Pending,UPI,143698,0,0,143698,5.0
+TRV00955,2024-11-19,2024-12-29,31,Male,Mumbai,India,Domestic,Adventure,Flight,6,14,Confirmed,UPI,350062,15,52509,297553,4.0
+TRV00355,2024-11-20,2025-02-27,42,Male,Kashmir,India,Domestic,Adventure,Flight,5,13,Confirmed,Cash,178181,0,0,178181,4.0
+TRV00488,2024-11-22,2025-01-01,22,Male,Switzerland,Switzerland,International,Luxury,Flight,4,4,Confirmed,Net Banking,786021,0,0,786021,4.0
+TRV00515,2024-11-22,2025-05-18,22,Female,London,United Kingdom,International,Luxury,Car,1,7,Confirmed,UPI,182883,0,0,182883,4.0
+TRV00146,2024-11-22,2025-01-06,52,Male,Kashmir,India,Domestic,Solo,Train,2,5,Completed,Credit Card,71256,10,7126,64130,4.0
+TRV00513,2024-11-23,2025-02-19,18,Female,Udaipur,India,Domestic,Adventure,Train,4,6,Cancelled,UPI,165945,10,16594,149351,4.0
+TRV00646,2024-11-23,2025-04-29,44,Male,Dubai,UAE,International,Adventure,Car,6,3,Confirmed,Credit Card,377805,10,37780,340025,4.0
+TRV00202,2024-11-24,2025-02-28,57,Male,Kashmir,India,Domestic,Luxury,Train,4,7,Completed,Net Banking,262752,15,39413,223339,4.0
+TRV00529,2024-11-25,2025-04-07,60,Male,Goa,India,Domestic,Solo,Flight,6,6,Completed,Credit Card,169225,15,25384,143841,2.0
+TRV00262,2024-11-26,2025-03-08,29,Female,Switzerland,Switzerland,International,Couple,Flight,3,5,Completed,Net Banking,513277,15,76992,436285,4.0
+TRV00497,2024-11-28,2024-12-05,37,Male,Goa,India,Domestic,Solo,Flight,4,5,Cancelled,Debit Card,44005,10,4400,39605,3.0
+TRV00257,2024-11-28,2025-05-23,57,Female,Goa,India,Domestic,Luxury,Bus,1,8,Pending,UPI,66715,0,0,66715,5.0
+TRV00379,2024-11-28,2025-03-20,46,Male,Jaipur,India,Domestic,Solo,Car,2,11,Cancelled,Credit Card,49652,15,7448,42204,4.0
+TRV00470,2024-11-29,2024-12-11,62,Male,Thailand,Thailand,International,Adventure,Bus,2,5,Completed,Cash,164645,0,0,164645,4.0
+TRV00818,2024-11-30,2025-05-04,46,Other,Jaipur,India,Domestic,Budget,Flight,5,3,Completed,UPI,89952,5,4498,85454,5.0
+TRV00429,2024-12-01,2025-02-08,31,Male,Thailand,Thailand,International,Solo,Flight,3,5,Completed,Cash,118262,5,5913,112349,5.0
+TRV00005,2024-12-02,2025-02-06,58,Female,Thailand,Thailand,International,Family,Car,4,11,Cancelled,Credit Card,642194,5,32110,610084,3.0
+TRV00414,2024-12-03,2024-12-13,47,Female,Maldives,Maldives,International,Adventure,Train,6,4,Confirmed,UPI,266062,10,26606,239456,
+TRV00735,2024-12-04,2025-04-24,38,Male,Bali,Indonesia,International,Couple,Flight,3,12,Completed,Credit Card,449185,15,67378,381807,
+TRV00486,2024-12-04,2025-03-19,60,Male,Thailand,Thailand,International,Couple,Car,4,11,Completed,Net Banking,156008,0,0,156008,3.0
+TRV00468,2024-12-06,2025-04-05,31,Male,Maldives,Maldives,International,Couple,Flight,1,5,Confirmed,Credit Card,84642,15,12696,71946,4.0
+TRV00453,2024-12-06,2025-03-06,40,Female,Goa,India,Domestic,Luxury,Train,3,7,Cancelled,UPI,98856,0,0,98856,
+TRV00831,2024-12-06,2025-02-26,44,Male,Switzerland,Switzerland,International,Family,Train,4,13,Completed,UPI,258069,15,38710,219359,4.0
+TRV00662,2024-12-08,2025-04-28,23,Female,Manali,India,Domestic,Solo,Train,2,7,Completed,UPI,39082,10,3908,35174,3.0
+TRV00964,2024-12-08,2025-03-09,45,Female,Kashmir,India,Domestic,Couple,Train,2,7,Cancelled,Credit Card,43742,0,0,43742,5.0
+TRV00274,2024-12-11,2025-06-03,19,Male,Paris,France,International,Budget,Flight,5,6,Confirmed,Credit Card,384252,5,19213,365039,2.0
+TRV00319,2024-12-12,2025-05-11,32,Male,Kerala,India,Domestic,Family,Train,1,14,Cancelled,UPI,52491,0,0,52491,3.0
+TRV00552,2024-12-13,2025-01-21,42,Female,Udaipur,India,Domestic,Adventure,Train,2,6,Completed,UPI,65590,10,6559,59031,3.0
+TRV00211,2024-12-13,2025-04-29,21,Female,Jaipur,India,Domestic,Couple,Bus,3,10,Cancelled,Debit Card,107581,10,10758,96823,3.0
+TRV00087,2024-12-15,2024-12-26,22,Female,Goa,India,Domestic,Solo,Car,4,12,Confirmed,UPI,143316,10,14332,128984,5.0
+TRV00390,2024-12-16,2025-06-09,45,Female,Goa,India,Domestic,Solo,Flight,4,10,Completed,Debit Card,76879,10,7688,69191,4.0
+TRV00773,2024-12-21,2025-04-23,62,Male,Mumbai,India,Domestic,Luxury,Bus,5,10,Completed,Debit Card,140413,15,21062,119351,4.0
+TRV00922,2024-12-23,2025-02-17,42,Male,Andaman,India,Domestic,Family,Bus,2,13,Completed,UPI,68684,15,10303,58381,4.0
+TRV00716,2024-12-26,2025-03-27,44,Female,Manali,India,Domestic,Family,Bus,1,13,Cancelled,UPI,36617,5,1831,34786,4.0
+TRV00057,2024-12-27,2025-03-04,18,Female,Maldives,Maldives,International,Solo,Car,5,7,Completed,Cash,145936,10,14594,131342,4.0
+TRV00231,2024-12-30,2025-02-26,47,Female,Thailand,Thailand,International,Budget,Bus,4,8,Completed,UPI,323059,5,16153,306906,4.0
+TRV00607,2025-01-02,2025-05-11,39,Male,Singapore,Singapore,International,Couple,Train,6,7,Completed,Credit Card,836774,15,125516,711258,4.0
+TRV00958,2025-01-02,2025-06-30,49,Male,Kerala,India,Domestic,Luxury,Flight,2,11,Cancelled,Cash,98036,10,9804,88232,5.0
+TRV00810,2025-01-03,2025-04-16,62,Male,Bali,Indonesia,International,Budget,Train,2,8,Cancelled,Net Banking,163240,20,32648,130592,3.0
+TRV00589,2025-01-03,2025-03-28,36,Female,Maldives,Maldives,International,Couple,Train,5,3,Confirmed,Cash,340133,10,34013,306120,5.0
+TRV00674,2025-01-05,2025-05-26,35,Male,Andaman,India,Domestic,Solo,Bus,5,8,Confirmed,Debit Card,93693,10,9369,84324,4.0
+TRV00169,2025-01-07,2025-04-08,28,Female,Goa,India,Domestic,Adventure,Flight,3,8,Completed,Debit Card,63982,10,6398,57584,5.0
+TRV00401,2025-01-08,2025-06-06,29,Male,Kashmir,India,Domestic,Couple,Flight,1,14,Completed,Credit Card,42193,10,4219,37974,3.0
+TRV00762,2025-01-09,2025-02-14,35,Male,Kashmir,India,Domestic,Family,Bus,2,4,Confirmed,UPI,60665,10,6066,54599,3.0
+TRV00548,2025-01-10,2025-01-28,57,Male,Dubai,UAE,International,Luxury,Flight,4,11,Confirmed,Credit Card,286585,10,28658,257927,5.0
+TRV00239,2025-01-10,2025-03-27,61,Female,Jaipur,India,Domestic,Couple,Flight,1,9,Cancelled,UPI,28684,0,0,28684,5.0
+TRV00341,2025-01-12,2025-04-27,23,Female,London,United Kingdom,International,Luxury,Flight,4,4,Completed,UPI,497746,15,74662,423084,2.0
+TRV00950,2025-01-12,2025-02-07,48,Male,Maldives,Maldives,International,Adventure,Flight,4,5,Confirmed,Debit Card,377915,15,56687,321228,3.0
+TRV00263,2025-01-13,2025-07-05,20,Female,Kerala,India,Domestic,Budget,Flight,2,2,Confirmed,Credit Card,14848,5,742,14106,3.0
+TRV00995,2025-01-13,2025-06-08,43,Female,Goa,India,Domestic,Solo,Train,4,11,Cancelled,Debit Card,130193,10,13019,117174,4.0
+TRV00582,2025-01-15,2025-04-22,36,Female,Andaman,India,Domestic,Budget,Train,2,1,Confirmed,Debit Card,25573,15,3836,21737,4.0
+TRV00627,2025-01-15,2025-04-06,36,Male,Jaipur,India,Domestic,Adventure,Flight,6,11,Cancelled,Net Banking,279578,0,0,279578,2.0
+TRV00459,2025-01-15,2025-05-20,61,Male,Switzerland,Switzerland,International,Luxury,Flight,1,12,Pending,Cash,152470,10,15247,137223,4.0
+TRV00223,2025-01-16,2025-06-16,30,Male,Dubai,UAE,International,Luxury,Flight,4,3,Confirmed,Cash,346763,0,0,346763,4.0
+TRV00103,2025-01-19,2025-01-29,26,Female,Paris,France,International,Solo,Flight,4,13,Completed,UPI,491714,10,49171,442543,4.0
+TRV00709,2025-01-20,2025-02-07,21,Female,Thailand,Thailand,International,Adventure,Train,5,3,Completed,Credit Card,376412,0,0,376412,5.0
+TRV00579,2025-01-20,2025-05-28,59,Female,Kashmir,India,Domestic,Family,Flight,3,13,Completed,UPI,79467,20,15893,63574,5.0
+TRV00713,2025-01-20,2025-03-24,56,Male,Paris,France,International,Adventure,Bus,3,9,Pending,Net Banking,437452,5,21873,415579,3.0
+TRV00190,2025-01-21,2025-05-24,36,Female,Paris,France,International,Adventure,Train,5,13,Confirmed,UPI,367862,15,55179,312683,4.0
+TRV00098,2025-01-21,2025-03-17,38,Female,Paris,France,International,Family,Car,1,13,Completed,Net Banking,86067,10,8607,77460,5.0
+TRV00335,2025-01-24,2025-07-01,42,Female,Dubai,UAE,International,Adventure,Flight,5,9,Completed,Credit Card,593150,15,88972,504178,
+TRV00332,2025-01-24,2025-04-16,42,Male,Maldives,Maldives,International,Solo,Flight,5,8,Completed,Cash,374264,10,37426,336838,
+TRV00353,2025-01-27,2025-06-05,59,Male,Switzerland,Switzerland,International,Solo,Car,3,14,Completed,Debit Card,249306,5,12465,236841,4.0
+TRV00944,2025-01-28,2025-05-25,65,Male,Jaipur,India,Domestic,Couple,Car,1,5,Pending,Net Banking,42018,0,0,42018,5.0
+TRV00503,2025-01-28,2025-02-20,45,Male,Manali,India,Domestic,Family,Flight,3,10,Cancelled,UPI,173894,10,17389,156505,4.0
+TRV00135,2025-01-28,2025-05-23,27,Male,Kerala,India,Domestic,Family,Flight,5,3,Confirmed,Net Banking,162484,5,8124,154360,3.0
+TRV00444,2025-01-30,2025-04-20,63,Male,Mumbai,India,Domestic,Solo,Bus,6,1,Completed,Net Banking,42818,15,6423,36395,5.0
+TRV00296,2025-01-31,2025-07-24,20,Male,Mumbai,India,Domestic,Couple,Train,3,14,Completed,UPI,120868,15,18130,102738,3.0
+TRV00091,2025-01-31,2025-02-09,50,Male,Kashmir,India,Domestic,Family,Flight,4,3,Completed,UPI,43420,10,4342,39078,4.0
+TRV00744,2025-02-01,2025-03-26,40,Female,Switzerland,Switzerland,International,Solo,Flight,3,5,Completed,UPI,269853,15,40478,229375,5.0
+TRV00366,2025-02-02,2025-03-04,43,Male,Andaman,India,Domestic,Adventure,Car,2,13,Completed,UPI,115112,0,0,115112,4.0
+TRV00273,2025-02-02,2025-05-13,39,Male,Paris,France,International,Solo,Car,1,5,Cancelled,Debit Card,74037,10,7404,66633,3.0
+TRV00678,2025-02-03,2025-03-01,27,Male,Thailand,Thailand,International,Adventure,Train,4,5,Completed,UPI,211320,10,21132,190188,4.0
+TRV00873,2025-02-03,2025-06-07,41,Female,Andaman,India,Domestic,Family,Bus,6,12,Confirmed,UPI,157972,15,23696,134276,2.0
+TRV00478,2025-02-03,2025-02-23,59,Female,London,United Kingdom,International,Luxury,Bus,6,5,Confirmed,UPI,667749,10,66775,600974,3.0
+TRV00864,2025-02-04,2025-05-01,61,Female,Manali,India,Domestic,Family,Flight,5,11,Pending,UPI,187635,5,9382,178253,4.0
+TRV00675,2025-02-04,2025-05-05,24,Female,Udaipur,India,Domestic,Couple,Train,1,7,Confirmed,Credit Card,16464,5,823,15641,5.0
+TRV00322,2025-02-07,2025-06-01,20,Female,Andaman,India,Domestic,Adventure,Flight,2,6,Confirmed,Debit Card,51298,15,7695,43603,4.0
+TRV00638,2025-02-07,2025-06-14,20,Female,Mumbai,India,Domestic,Budget,Flight,5,4,Completed,UPI,92932,10,9293,83639,4.0
+TRV00641,2025-02-07,2025-07-04,46,Other,Kashmir,India,Domestic,Budget,Train,6,8,Completed,Net Banking,156365,0,0,156365,3.0
+TRV00718,2025-02-09,2025-03-23,52,Male,Manali,India,Domestic,Luxury,Flight,4,8,Completed,Credit Card,257942,0,0,257942,4.0
+TRV00002,2025-02-09,2025-07-30,30,Female,Jaipur,India,Domestic,Family,Train,4,5,Confirmed,Credit Card,183316,10,18332,164984,5.0
+TRV00237,2025-02-09,2025-05-25,50,Female,Andaman,India,Domestic,Solo,Flight,4,3,Completed,Cash,110171,5,5509,104662,3.0
+TRV00303,2025-02-12,2025-03-01,45,Female,Manali,India,Domestic,Solo,Train,3,12,Completed,Net Banking,121279,10,12128,109151,2.0
+TRV00659,2025-02-14,2025-04-10,27,Female,Udaipur,India,Domestic,Budget,Flight,3,10,Pending,Credit Card,50030,10,5003,45027,4.0
+TRV00015,2025-02-16,2025-07-21,58,Female,Mumbai,India,Domestic,Couple,Flight,3,4,Confirmed,Credit Card,53712,15,8057,45655,
+TRV00120,2025-02-18,2025-08-03,20,Other,Switzerland,Switzerland,International,Luxury,Train,4,4,Completed,UPI,149517,10,14952,134565,
+TRV00438,2025-02-19,2025-07-07,19,Male,Jaipur,India,Domestic,Family,Flight,5,10,Confirmed,Cash,274839,5,13742,261097,3.0
+TRV00052,2025-02-20,2025-03-23,19,Male,Jaipur,India,Domestic,Budget,Flight,2,7,Completed,Credit Card,43139,5,2157,40982,
+TRV00384,2025-02-22,2025-06-15,29,Male,Maldives,Maldives,International,Budget,Flight,3,2,Confirmed,Net Banking,106498,0,0,106498,3.0
+TRV00982,2025-02-22,2025-08-14,29,Male,Switzerland,Switzerland,International,Family,Flight,1,3,Cancelled,UPI,80461,15,12069,68392,4.0
+TRV00920,2025-02-24,2025-05-06,63,Male,Udaipur,India,Domestic,Budget,Car,4,10,Pending,Cash,108435,10,10844,97591,5.0
+TRV00998,2025-02-25,2025-05-21,19,Male,Udaipur,India,Domestic,Luxury,Bus,1,6,Completed,UPI,34623,10,3462,31161,3.0
+TRV00348,2025-02-26,2025-07-24,21,Female,Goa,India,Domestic,Solo,Train,2,3,Confirmed,Credit Card,52925,15,7939,44986,3.0
+TRV00759,2025-03-01,2025-03-31,19,Male,Switzerland,Switzerland,International,Couple,Bus,1,13,Completed,Debit Card,126439,10,12644,113795,3.0
+TRV00340,2025-03-02,2025-08-22,48,Male,Singapore,Singapore,International,Budget,Train,6,7,Confirmed,Credit Card,434227,0,0,434227,5.0
+TRV00608,2025-03-02,2025-06-25,29,Female,Mumbai,India,Domestic,Budget,Flight,6,9,Confirmed,Debit Card,151766,15,22765,129001,4.0
+TRV00940,2025-03-05,2025-08-16,36,Female,Udaipur,India,Domestic,Adventure,Flight,4,4,Completed,Credit Card,115940,10,11594,104346,4.0
+TRV00661,2025-03-05,2025-08-23,65,Male,Kashmir,India,Domestic,Budget,Flight,1,6,Confirmed,Credit Card,26153,20,5231,20922,3.0
+TRV00796,2025-03-05,2025-03-26,20,Male,Goa,India,Domestic,Couple,Car,5,8,Confirmed,Credit Card,270901,5,13545,257356,5.0
+TRV00236,2025-03-06,2025-06-23,32,Male,Singapore,Singapore,International,Budget,Flight,1,4,Completed,Cash,87546,10,8755,78791,5.0
+TRV00789,2025-03-08,2025-06-15,38,Male,Manali,India,Domestic,Budget,Train,4,9,Confirmed,UPI,99130,15,14870,84260,
+TRV00185,2025-03-10,2025-03-27,38,Male,Kerala,India,Domestic,Solo,Flight,5,11,Completed,Net Banking,187864,20,37573,150291,4.0
+TRV00038,2025-03-10,2025-06-30,47,Male,Jaipur,India,Domestic,Luxury,Train,2,1,Completed,Credit Card,26124,10,2612,23512,5.0
+TRV00763,2025-03-12,2025-06-22,61,Female,Jaipur,India,Domestic,Luxury,Bus,5,6,Confirmed,Credit Card,74528,10,7453,67075,3.0
+TRV00221,2025-03-13,2025-08-30,46,Female,Switzerland,Switzerland,International,Luxury,Train,6,5,Completed,Credit Card,227288,0,0,227288,2.0
+TRV00109,2025-03-13,2025-06-11,42,Male,Paris,France,International,Solo,Flight,1,7,Confirmed,Net Banking,39074,0,0,39074,
+TRV00447,2025-03-15,2025-07-02,50,Female,Kerala,India,Domestic,Budget,Train,4,8,Completed,Debit Card,146202,0,0,146202,2.0
+TRV00492,2025-03-16,2025-05-10,34,Female,Thailand,Thailand,International,Solo,Flight,4,1,Cancelled,Cash,87456,5,4373,83083,4.0
+TRV00602,2025-03-19,2025-06-11,30,Female,Mumbai,India,Domestic,Luxury,Train,3,1,Completed,Credit Card,35884,0,0,35884,5.0
+TRV00970,2025-03-19,2025-04-19,48,Male,Mumbai,India,Domestic,Luxury,Train,6,6,Completed,Net Banking,360604,10,36060,324544,
+TRV00888,2025-03-22,2025-05-20,58,Male,Jaipur,India,Domestic,Couple,Bus,2,13,Confirmed,Debit Card,106047,0,0,106047,5.0
+TRV00077,2025-03-22,2025-07-21,33,Female,Kerala,India,Domestic,Luxury,Train,2,12,Confirmed,UPI,96427,0,0,96427,4.0
+TRV00027,2025-03-22,2025-06-24,30,Male,Udaipur,India,Domestic,Solo,Flight,5,7,Cancelled,Debit Card,192080,10,19208,172872,4.0
+TRV00026,2025-03-23,2025-05-28,53,Male,Manali,India,Domestic,Couple,Train,4,9,Confirmed,Cash,178384,5,8919,169465,4.0
+TRV00710,2025-03-24,2025-08-04,42,Female,Jaipur,India,Domestic,Luxury,Flight,6,7,Confirmed,UPI,198237,10,19824,178413,
+TRV00054,2025-03-25,2025-07-25,44,Male,Maldives,Maldives,International,Couple,Flight,4,6,Completed,UPI,388494,0,0,388494,5.0
+TRV00023,2025-03-28,2025-09-21,32,Male,Manali,India,Domestic,Adventure,Train,2,1,Completed,Net Banking,82772,5,4139,78633,3.0
+TRV00968,2025-03-29,2025-04-06,43,Male,Mumbai,India,Domestic,Adventure,Car,5,5,Cancelled,Credit Card,224894,15,33734,191160,5.0
+TRV00104,2025-03-30,2025-05-28,57,Male,Thailand,Thailand,International,Luxury,Flight,6,6,Confirmed,Debit Card,946100,10,94610,851490,4.0
+TRV00140,2025-04-03,2025-07-04,64,Male,Thailand,Thailand,International,Couple,Bus,3,9,Completed,UPI,298084,5,14904,283180,4.0
+TRV00129,2025-04-03,2025-07-06,23,Male,London,United Kingdom,International,Solo,Flight,4,11,Completed,Net Banking,417498,5,20875,396623,4.0
+TRV00118,2025-04-05,2025-08-01,19,Female,Andaman,India,Domestic,Luxury,Flight,2,12,Completed,Cash,105980,10,10598,95382,1.0
+TRV00160,2025-04-05,2025-08-11,58,Female,London,United Kingdom,International,Family,Flight,1,11,Confirmed,Net Banking,75528,10,7553,67975,3.0
+TRV00520,2025-04-07,2025-08-17,25,Male,Singapore,Singapore,International,Luxury,Train,1,1,Confirmed,Net Banking,100388,0,0,100388,5.0
+TRV00205,2025-04-08,2025-04-24,31,Male,Bali,Indonesia,International,Couple,Flight,5,9,Completed,Cash,635889,20,127178,508711,5.0
+TRV00127,2025-04-09,2025-04-18,25,Female,Paris,France,International,Family,Flight,3,1,Confirmed,UPI,258762,15,38814,219948,3.0
+TRV00368,2025-04-09,2025-06-15,29,Female,Manali,India,Domestic,Budget,Flight,5,4,Cancelled,Net Banking,74700,5,3735,70965,
+TRV00290,2025-04-10,2025-08-21,53,Male,Kashmir,India,Domestic,Luxury,Flight,1,5,Confirmed,Debit Card,28036,20,5607,22429,4.0
+TRV00289,2025-04-12,2025-04-29,31,Male,Bali,Indonesia,International,Couple,Train,3,9,Confirmed,UPI,340029,0,0,340029,2.0
+TRV00568,2025-04-13,2025-05-08,43,Male,Bali,Indonesia,International,Adventure,Flight,4,3,Completed,Credit Card,374950,20,74990,299960,5.0
+TRV00852,2025-04-14,2025-10-10,61,Male,Mumbai,India,Domestic,Adventure,Flight,6,9,Confirmed,UPI,326782,15,49017,277765,4.0
+TRV00145,2025-04-14,2025-10-04,61,Female,Switzerland,Switzerland,International,Adventure,Flight,1,6,Cancelled,Net Banking,147561,10,14756,132805,4.0
+TRV00845,2025-04-16,2025-06-12,53,Female,Manali,India,Domestic,Budget,Bus,2,12,Completed,Net Banking,47426,5,2371,45055,5.0
+TRV00269,2025-04-17,2025-07-14,20,Female,Manali,India,Domestic,Solo,Bus,5,3,Completed,Credit Card,72734,15,10910,61824,3.0
+TRV00528,2025-04-18,2025-08-14,51,Female,Paris,France,International,Budget,Bus,5,13,Confirmed,Net Banking,331188,10,33119,298069,4.0
+TRV00612,2025-04-18,2025-06-27,48,Male,Switzerland,Switzerland,International,Family,Flight,1,11,Completed,Debit Card,172626,15,25894,146732,5.0
+TRV00399,2025-04-18,2025-07-21,52,Female,Thailand,Thailand,International,Luxury,Car,1,3,Cancelled,Cash,166630,0,0,166630,2.0
+TRV00779,2025-04-19,2025-06-20,41,Female,Andaman,India,Domestic,Couple,Flight,5,6,Confirmed,Credit Card,205708,10,20571,185137,4.0
+TRV00071,2025-04-19,2025-06-15,18,Female,Mumbai,India,Domestic,Budget,Flight,1,7,Confirmed,Credit Card,12780,0,0,12780,4.0
+TRV00901,2025-04-20,2025-09-24,21,Male,Singapore,Singapore,International,Couple,Bus,6,1,Completed,UPI,538676,0,0,538676,
+TRV00106,2025-04-20,2025-06-01,27,Male,Kashmir,India,Domestic,Family,Flight,1,5,Completed,UPI,35410,0,0,35410,5.0
+TRV00085,2025-04-22,2025-06-07,19,Female,Dubai,UAE,International,Family,Bus,4,11,Completed,UPI,208142,0,0,208142,
+TRV00110,2025-04-22,2025-07-01,63,Male,Kerala,India,Domestic,Family,Flight,3,6,Completed,Debit Card,125171,10,12517,112654,5.0
+TRV00295,2025-04-24,2025-09-07,59,Male,Bali,Indonesia,International,Family,Flight,3,1,Cancelled,Credit Card,173226,15,25984,147242,4.0
+TRV00655,2025-04-24,2025-05-22,49,Female,Maldives,Maldives,International,Adventure,Train,5,14,Pending,UPI,371419,0,0,371419,4.0
+TRV00007,2025-04-25,2025-06-06,33,Male,Andaman,India,Domestic,Couple,Car,3,8,Completed,Debit Card,87877,0,0,87877,4.0
+TRV00601,2025-04-26,2025-06-27,49,Male,Andaman,India,Domestic,Solo,Flight,6,7,Cancelled,Credit Card,195665,0,0,195665,5.0
+TRV00953,2025-04-26,2025-08-27,47,Male,Manali,India,Domestic,Family,Flight,1,8,Confirmed,Debit Card,52411,0,0,52411,4.0
+TRV00123,2025-04-26,2025-07-13,26,Male,Jaipur,India,Domestic,Adventure,Flight,6,14,Confirmed,Debit Card,175162,5,8758,166404,5.0
+TRV00016,2025-04-26,2025-09-28,30,Male,Mumbai,India,Domestic,Couple,Bus,1,2,Confirmed,Debit Card,20082,5,1004,19078,3.0
+TRV00301,2025-04-26,2025-09-09,52,Female,Andaman,India,Domestic,Family,Train,2,3,Confirmed,UPI,21820,10,2182,19638,4.0
+TRV00752,2025-04-26,2025-06-26,44,Male,Maldives,Maldives,International,Solo,Flight,4,11,Completed,UPI,340616,5,17031,323585,2.0
+TRV00596,2025-04-30,2025-06-30,64,Male,Manali,India,Domestic,Family,Bus,3,3,Completed,UPI,96409,0,0,96409,3.0
+TRV00405,2025-05-01,2025-07-12,24,Male,Kashmir,India,Domestic,Budget,Flight,5,9,Completed,Net Banking,122872,15,18431,104441,4.0
+TRV00416,2025-05-01,2025-06-08,62,Female,Goa,India,Domestic,Adventure,Flight,3,3,Confirmed,UPI,104258,20,20852,83406,3.0
+TRV00056,2025-05-02,2025-09-12,58,Female,Kerala,India,Domestic,Family,Flight,3,4,Cancelled,UPI,70019,5,3501,66518,4.0
+TRV00838,2025-05-04,2025-07-31,63,Male,Goa,India,Domestic,Adventure,Car,2,13,Completed,UPI,110282,0,0,110282,3.0
+TRV00510,2025-05-04,2025-10-02,62,Other,Bali,Indonesia,International,Family,Bus,1,12,Confirmed,Credit Card,125739,10,12574,113165,3.0
+TRV00090,2025-05-04,2025-08-01,33,Male,Kashmir,India,Domestic,Couple,Flight,1,9,Confirmed,UPI,43192,0,0,43192,4.0
+TRV00406,2025-05-05,2025-08-11,55,Male,Paris,France,International,Solo,Flight,3,13,Completed,UPI,269720,10,26972,242748,5.0
+TRV00553,2025-05-06,2025-08-15,55,Female,Mumbai,India,Domestic,Adventure,Flight,4,6,Confirmed,UPI,143195,0,0,143195,4.0
+TRV00522,2025-05-08,2025-07-16,34,Female,Thailand,Thailand,International,Family,Train,3,13,Completed,Credit Card,272551,10,27255,245296,3.0
+TRV00244,2025-05-08,2025-08-11,44,Male,Kashmir,India,Domestic,Family,Flight,2,6,Confirmed,Net Banking,85299,10,8530,76769,2.0
+TRV00636,2025-05-08,2025-06-22,20,Female,Mumbai,India,Domestic,Budget,Car,2,1,Confirmed,UPI,28986,15,4348,24638,
+TRV00685,2025-05-10,2025-10-12,64,Female,Jaipur,India,Domestic,Adventure,Car,6,8,Confirmed,Credit Card,187830,10,18783,169047,5.0
+TRV00802,2025-05-11,2025-08-27,63,Male,Singapore,Singapore,International,Luxury,Car,1,3,Cancelled,Credit Card,67217,0,0,67217,
+TRV00328,2025-05-12,2025-09-14,22,Other,Udaipur,India,Domestic,Adventure,Bus,5,14,Completed,UPI,200200,10,20020,180180,4.0
+TRV00792,2025-05-14,2025-10-02,34,Male,Andaman,India,Domestic,Budget,Flight,6,10,Completed,UPI,130334,0,0,130334,4.0
+TRV00170,2025-05-16,2025-06-03,42,Female,Kashmir,India,Domestic,Solo,Bus,4,1,Confirmed,Credit Card,126394,15,18959,107435,3.0
+TRV00705,2025-05-18,2025-06-16,19,Female,Singapore,Singapore,International,Couple,Train,2,2,Cancelled,Credit Card,298755,0,0,298755,5.0
+TRV00133,2025-05-18,2025-11-04,27,Female,Maldives,Maldives,International,Luxury,Flight,3,9,Completed,Cash,479652,0,0,479652,5.0
+TRV00899,2025-05-18,2025-07-09,19,Female,London,United Kingdom,International,Luxury,Bus,6,6,Confirmed,Debit Card,272563,0,0,272563,5.0
+TRV00469,2025-05-18,2025-06-25,50,Male,Maldives,Maldives,International,Couple,Flight,4,4,Confirmed,Net Banking,191854,15,28778,163076,3.0
+TRV00232,2025-05-18,2025-10-21,29,Male,Andaman,India,Domestic,Family,Car,5,9,Completed,UPI,207698,10,20770,186928,2.0
+TRV00248,2025-05-19,2025-06-20,64,Female,Mumbai,India,Domestic,Adventure,Train,2,10,Confirmed,UPI,37828,15,5674,32154,3.0
+TRV00041,2025-05-20,2025-10-28,41,Female,Kerala,India,Domestic,Family,Train,1,2,Confirmed,Debit Card,20113,10,2011,18102,
+TRV00400,2025-05-20,2025-06-05,18,Female,Bali,Indonesia,International,Adventure,Flight,5,1,Completed,Net Banking,127012,0,0,127012,4.0
+TRV00501,2025-05-21,2025-05-30,55,Male,Kashmir,India,Domestic,Solo,Bus,1,12,Confirmed,Cash,25324,0,0,25324,2.0
+TRV00246,2025-05-21,2025-09-01,49,Female,Jaipur,India,Domestic,Budget,Flight,5,3,Confirmed,UPI,148224,10,14822,133402,5.0
+TRV00835,2025-05-21,2025-09-12,31,Male,London,United Kingdom,International,Couple,Flight,2,2,Completed,UPI,280085,10,28008,252077,5.0
+TRV00790,2025-05-23,2025-08-16,21,Female,Kerala,India,Domestic,Luxury,Train,3,2,Completed,Credit Card,45983,5,2299,43684,5.0
+TRV00354,2025-05-23,2025-09-08,31,Female,Switzerland,Switzerland,International,Solo,Car,4,2,Confirmed,Credit Card,414766,5,20738,394028,
+TRV00597,2025-05-27,2025-08-17,65,Female,Singapore,Singapore,International,Luxury,Flight,1,1,Completed,Credit Card,181091,10,18109,162982,2.0
+TRV00912,2025-05-27,2025-09-23,24,Male,Goa,India,Domestic,Couple,Bus,3,6,Completed,Debit Card,127679,15,19152,108527,4.0
+TRV00267,2025-05-29,2025-06-15,39,Male,Kerala,India,Domestic,Couple,Flight,6,3,Confirmed,Cash,187777,15,28167,159610,4.0
+TRV00374,2025-05-31,2025-06-24,21,Male,Udaipur,India,Domestic,Luxury,Train,1,9,Completed,Debit Card,39992,10,3999,35993,3.0
+TRV00275,2025-05-31,2025-06-08,57,Male,Mumbai,India,Domestic,Couple,Train,3,2,Pending,Credit Card,142251,5,7113,135138,4.0
+TRV00876,2025-05-31,2025-10-02,34,Male,Jaipur,India,Domestic,Adventure,Flight,3,9,Confirmed,Debit Card,89288,10,8929,80359,
+TRV00518,2025-05-31,2025-08-21,35,Male,Thailand,Thailand,International,Luxury,Flight,3,7,Confirmed,Debit Card,279308,20,55862,223446,4.0
+TRV00287,2025-06-01,2025-11-16,37,Female,Mumbai,India,Domestic,Couple,Bus,5,7,Confirmed,UPI,94913,20,18983,75930,3.0
+TRV00412,2025-06-01,2025-11-06,44,Female,Goa,India,Domestic,Family,Flight,3,5,Cancelled,UPI,110368,0,0,110368,5.0
+TRV00975,2025-06-02,2025-09-08,28,Male,Dubai,UAE,International,Solo,Train,6,6,Confirmed,Net Banking,431914,5,21596,410318,3.0
+TRV00556,2025-06-02,2025-09-12,39,Female,Kashmir,India,Domestic,Luxury,Train,4,8,Completed,Debit Card,241937,20,48387,193550,4.0
+TRV00216,2025-06-03,2025-09-26,59,Male,Kerala,India,Domestic,Adventure,Flight,6,4,Confirmed,Debit Card,182205,10,18220,163985,4.0
+TRV00993,2025-06-03,2025-10-24,26,Male,Paris,France,International,Adventure,Train,3,14,Completed,UPI,227981,10,22798,205183,1.0
+TRV01000,2025-06-04,2025-08-17,37,Female,Kerala,India,Domestic,Luxury,Flight,3,5,Completed,Debit Card,100314,15,15047,85267,5.0
+TRV00860,2025-06-06,2025-11-09,60,Female,Andaman,India,Domestic,Solo,Flight,4,8,Cancelled,Debit Card,74548,10,7455,67093,2.0
+TRV00352,2025-06-07,2025-08-06,62,Male,Kerala,India,Domestic,Couple,Flight,3,7,Completed,UPI,80653,10,8065,72588,
+TRV00583,2025-06-10,2025-10-16,56,Male,Manali,India,Domestic,Adventure,Flight,4,3,Completed,Credit Card,164705,10,16470,148235,
+TRV00945,2025-06-10,2025-07-30,35,Male,Singapore,Singapore,International,Family,Train,6,13,Confirmed,Net Banking,599210,10,59921,539289,5.0
+TRV00758,2025-06-11,2025-11-05,53,Male,Mumbai,India,Domestic,Adventure,Flight,6,9,Pending,Cash,113768,10,11377,102391,3.0
+TRV00669,2025-06-11,2025-09-21,24,Female,Manali,India,Domestic,Budget,Flight,2,3,Completed,Credit Card,31850,20,6370,25480,4.0
+TRV00426,2025-06-12,2025-09-22,47,Male,Switzerland,Switzerland,International,Couple,Train,5,4,Completed,Credit Card,774519,0,0,774519,4.0
+TRV00826,2025-06-13,2025-07-25,56,Female,Kerala,India,Domestic,Solo,Train,6,12,Confirmed,UPI,256025,10,25602,230423,5.0
+TRV00647,2025-06-13,2025-07-26,38,Male,Kashmir,India,Domestic,Budget,Flight,4,5,Completed,Credit Card,47658,5,2383,45275,4.0
+TRV00740,2025-06-14,2025-09-18,21,Male,Jaipur,India,Domestic,Budget,Flight,3,8,Confirmed,Net Banking,97430,0,0,97430,1.0
+TRV00199,2025-06-16,2025-10-03,43,Male,Switzerland,Switzerland,International,Luxury,Train,4,7,Completed,Credit Card,745252,5,37263,707989,3.0
+TRV00714,2025-06-16,2025-12-03,42,Male,Jaipur,India,Domestic,Couple,Bus,1,7,Confirmed,UPI,23540,15,3531,20009,5.0
+TRV00821,2025-06-18,2025-08-06,46,Other,Jaipur,India,Domestic,Couple,Car,1,1,Confirmed,UPI,19803,15,2970,16833,5.0
+TRV00373,2025-06-19,2025-08-29,30,Female,Kashmir,India,Domestic,Solo,Flight,6,6,Confirmed,Credit Card,111515,10,11152,100363,4.0
+TRV00885,2025-06-19,2025-07-04,44,Male,Andaman,India,Domestic,Family,Flight,2,11,Confirmed,Debit Card,119558,5,5978,113580,5.0
+TRV00356,2025-06-19,2025-09-10,54,Female,Maldives,Maldives,International,Luxury,Bus,6,5,Confirmed,UPI,342850,0,0,342850,4.0
+TRV00795,2025-06-20,2025-08-02,24,Female,Maldives,Maldives,International,Luxury,Flight,1,4,Pending,Credit Card,63202,5,3160,60042,2.0
+TRV00069,2025-06-22,2025-09-13,29,Female,Udaipur,India,Domestic,Family,Flight,1,4,Completed,UPI,11184,5,559,10625,
+TRV00934,2025-06-22,2025-10-04,37,Female,Switzerland,Switzerland,International,Family,Train,4,10,Confirmed,Debit Card,683369,10,68337,615032,4.0
+TRV00004,2025-06-22,2025-08-04,44,Female,Mumbai,India,Domestic,Family,Bus,5,12,Completed,Cash,118440,15,17766,100674,5.0
+TRV00652,2025-06-25,2025-07-06,44,Female,Udaipur,India,Domestic,Family,Car,5,6,Cancelled,Credit Card,178297,10,17830,160467,3.0
+TRV00487,2025-06-27,2025-12-01,20,Female,London,United Kingdom,International,Budget,Bus,2,6,Pending,Cash,172275,15,25841,146434,5.0
+TRV00884,2025-06-30,2025-12-17,26,Female,Kerala,India,Domestic,Couple,Train,4,5,Confirmed,Credit Card,195590,0,0,195590,3.0
+TRV00701,2025-07-04,2025-10-08,46,Female,Kashmir,India,Domestic,Family,Train,1,11,Confirmed,UPI,36230,0,0,36230,5.0
+TRV00751,2025-07-04,2025-11-07,51,Male,Mumbai,India,Domestic,Couple,Flight,1,4,Cancelled,Debit Card,17063,15,2559,14504,5.0
+TRV00305,2025-07-05,2025-08-27,28,Female,Singapore,Singapore,International,Budget,Bus,5,5,Completed,Credit Card,191644,5,9582,182062,
+TRV00357,2025-07-05,2025-08-15,30,Male,Mumbai,India,Domestic,Budget,Car,2,8,Confirmed,UPI,47786,5,2389,45397,3.0
+TRV00413,2025-07-06,2025-08-06,51,Female,Kashmir,India,Domestic,Couple,Flight,3,5,Completed,UPI,120497,15,18075,102422,5.0
+TRV00861,2025-07-08,2025-09-10,18,Female,Paris,France,International,Budget,Flight,6,9,Confirmed,UPI,233395,10,23340,210055,5.0
+TRV00657,2025-07-08,2025-10-09,63,Female,Singapore,Singapore,International,Solo,Car,5,8,Completed,UPI,537586,0,0,537586,5.0
+TRV00628,2025-07-09,2025-11-22,41,Female,Kashmir,India,Domestic,Family,Bus,6,14,Cancelled,Credit Card,260330,10,26033,234297,1.0
+TRV00055,2025-07-10,2025-12-19,60,Male,Mumbai,India,Domestic,Solo,Train,2,4,Pending,Debit Card,39061,5,1953,37108,4.0
+TRV00949,2025-07-10,2025-10-22,37,Male,Mumbai,India,Domestic,Adventure,Car,6,3,Completed,UPI,168098,15,25215,142883,5.0
+TRV00932,2025-07-11,2025-12-14,53,Male,Maldives,Maldives,International,Budget,Bus,1,13,Completed,UPI,107791,10,10779,97012,3.0
+TRV00455,2025-07-11,2026-01-05,37,Female,Goa,India,Domestic,Budget,Flight,1,7,Confirmed,UPI,35161,0,0,35161,
+TRV00345,2025-07-12,2025-09-03,56,Male,Udaipur,India,Domestic,Couple,Train,3,14,Pending,UPI,175875,0,0,175875,4.0
+TRV00680,2025-07-12,2025-12-12,49,Female,Jaipur,India,Domestic,Budget,Bus,2,10,Completed,UPI,57776,5,2889,54887,5.0
+TRV00392,2025-07-14,2025-10-16,30,Male,Udaipur,India,Domestic,Adventure,Flight,6,10,Completed,UPI,328725,0,0,328725,5.0
+TRV00033,2025-07-15,2025-09-06,18,Female,Thailand,Thailand,International,Couple,Flight,1,11,Confirmed,Credit Card,133355,20,26671,106684,4.0
+TRV00693,2025-07-19,2025-09-11,41,Female,Jaipur,India,Domestic,Luxury,Flight,6,10,Confirmed,Cash,262387,5,13119,249268,5.0
+TRV00286,2025-07-19,2025-12-31,24,Female,Andaman,India,Domestic,Luxury,Bus,5,8,Cancelled,Debit Card,324738,10,32474,292264,5.0
+TRV00738,2025-07-20,2025-11-06,27,Female,Udaipur,India,Domestic,Luxury,Flight,2,4,Completed,Credit Card,28519,15,4278,24241,5.0
+TRV00805,2025-07-21,2025-08-05,37,Female,Switzerland,Switzerland,International,Adventure,Flight,2,8,Confirmed,UPI,161922,5,8096,153826,3.0
+TRV00010,2025-07-21,2025-12-16,61,Other,London,United Kingdom,International,Solo,Bus,2,12,Confirmed,Debit Card,202316,15,30347,171969,5.0
+TRV00915,2025-07-22,2025-09-10,58,Male,Kerala,India,Domestic,Solo,Flight,3,13,Confirmed,Cash,122208,10,12221,109987,
+TRV00906,2025-07-22,2025-10-26,43,Male,Udaipur,India,Domestic,Couple,Bus,6,5,Completed,Net Banking,284825,15,42724,242101,3.0
+TRV00727,2025-07-22,2025-12-12,63,Other,Dubai,UAE,International,Solo,Flight,5,3,Cancelled,UPI,513868,10,51387,462481,5.0
+TRV00253,2025-07-23,2025-09-21,34,Male,Jaipur,India,Domestic,Luxury,Bus,6,9,Confirmed,UPI,405647,10,40565,365082,4.0
+TRV00509,2025-07-23,2025-11-16,59,Female,Goa,India,Domestic,Solo,Train,4,10,Completed,Debit Card,85505,10,8550,76955,4.0
+TRV00508,2025-07-24,2025-08-02,33,Male,Jaipur,India,Domestic,Solo,Flight,4,9,Cancelled,UPI,157637,10,15764,141873,4.0
+TRV00972,2025-07-24,2025-12-18,33,Female,Mumbai,India,Domestic,Couple,Bus,6,14,Confirmed,Credit Card,318284,0,0,318284,3.0
+TRV00576,2025-07-25,2025-08-10,61,Male,Udaipur,India,Domestic,Solo,Car,2,2,Confirmed,UPI,46430,5,2322,44108,4.0
+TRV00370,2025-07-27,2025-08-09,39,Female,Bali,Indonesia,International,Budget,Train,3,6,Completed,Net Banking,309254,0,0,309254,
+TRV00061,2025-07-27,2026-01-20,61,Male,Dubai,UAE,International,Adventure,Train,3,4,Completed,Cash,149880,15,22482,127398,5.0
+TRV00872,2025-07-30,2025-09-04,23,Female,Kashmir,India,Domestic,Luxury,Flight,2,4,Confirmed,Debit Card,79781,0,0,79781,5.0
+TRV00900,2025-08-02,2025-10-10,32,Male,Andaman,India,Domestic,Solo,Car,6,13,Cancelled,Debit Card,272286,15,40843,231443,3.0
+TRV00432,2025-08-04,2025-08-15,58,Male,Manali,India,Domestic,Adventure,Bus,3,7,Confirmed,Net Banking,94151,15,14123,80028,4.0
+TRV00665,2025-08-05,2025-10-11,37,Female,Udaipur,India,Domestic,Solo,Flight,6,1,Completed,Net Banking,153999,15,23100,130899,4.0
+TRV00764,2025-08-07,2026-01-08,54,Male,Goa,India,Domestic,Luxury,Flight,5,4,Cancelled,Net Banking,143534,15,21530,122004,3.0
+TRV00776,2025-08-07,2025-10-01,30,Female,London,United Kingdom,International,Budget,Flight,4,14,Completed,Debit Card,341866,5,17093,324773,4.0
+TRV00172,2025-08-07,2025-12-30,21,Male,Thailand,Thailand,International,Adventure,Flight,2,12,Confirmed,Cash,274608,10,27461,247147,3.0
+TRV00983,2025-08-08,2025-09-07,19,Male,Manali,India,Domestic,Budget,Bus,5,1,Completed,UPI,104048,15,15607,88441,4.0
+TRV00893,2025-08-09,2025-11-06,31,Male,Kerala,India,Domestic,Solo,Flight,5,11,Completed,Credit Card,114848,10,11485,103363,3.0
+TRV00407,2025-08-09,2025-11-04,51,Female,Kashmir,India,Domestic,Solo,Car,4,1,Completed,Credit Card,89832,15,13475,76357,5.0
+TRV00050,2025-08-09,2025-09-16,26,Male,Jaipur,India,Domestic,Family,Bus,1,1,Pending,Net Banking,20955,0,0,20955,5.0
+TRV00258,2025-08-10,2026-01-21,59,Female,Manali,India,Domestic,Solo,Flight,2,7,Completed,Debit Card,24904,5,1245,23659,4.0
+TRV00255,2025-08-11,2025-12-14,37,Female,Kerala,India,Domestic,Luxury,Flight,3,9,Completed,UPI,150165,5,7508,142657,
+TRV00458,2025-08-13,2025-12-13,59,Female,Andaman,India,Domestic,Luxury,Flight,1,2,Confirmed,UPI,30716,10,3072,27644,4.0
+TRV00897,2025-08-15,2025-09-10,50,Male,Kashmir,India,Domestic,Couple,Flight,3,9,Completed,Debit Card,114308,5,5715,108593,2.0
+TRV00166,2025-08-16,2025-10-02,54,Male,Udaipur,India,Domestic,Budget,Train,4,13,Pending,UPI,95741,0,0,95741,4.0
+TRV00654,2025-08-19,2025-09-13,57,Male,Thailand,Thailand,International,Couple,Train,6,13,Pending,UPI,641952,10,64195,577757,4.0
+TRV00309,2025-08-21,2025-11-18,34,Female,Mumbai,India,Domestic,Couple,Train,6,12,Confirmed,Debit Card,163562,10,16356,147206,5.0
+TRV00182,2025-08-22,2025-12-05,60,Other,Maldives,Maldives,International,Couple,Flight,3,10,Confirmed,Credit Card,391391,15,58709,332682,5.0
+TRV00874,2025-08-22,2025-10-10,42,Male,Mumbai,India,Domestic,Luxury,Flight,2,12,Confirmed,Credit Card,100938,5,5047,95891,5.0
+TRV00003,2025-08-22,2025-11-12,65,Male,Kerala,India,Domestic,Solo,Bus,5,11,Pending,Credit Card,154254,5,7713,146541,4.0
+TRV00388,2025-08-22,2025-10-14,38,Male,Manali,India,Domestic,Luxury,Train,4,1,Confirmed,Cash,35252,10,3525,31727,5.0
+TRV00230,2025-08-25,2025-10-12,34,Male,Maldives,Maldives,International,Budget,Train,2,5,Completed,UPI,89346,10,8935,80411,1.0
+TRV00393,2025-08-26,2025-12-09,63,Female,London,United Kingdom,International,Budget,Flight,2,10,Completed,Credit Card,175867,5,8793,167074,5.0
+TRV00586,2025-08-31,2025-09-22,32,Male,Jaipur,India,Domestic,Budget,Flight,6,9,Confirmed,Debit Card,114970,10,11497,103473,5.0
+TRV00700,2025-09-01,2025-12-20,22,Male,Andaman,India,Domestic,Family,Train,2,14,Confirmed,UPI,80162,5,4008,76154,3.0
+TRV00377,2025-09-01,2026-02-06,31,Male,Paris,France,International,Adventure,Train,6,8,Confirmed,UPI,301845,15,45277,256568,1.0
+TRV00456,2025-09-02,2025-10-07,57,Female,Kashmir,India,Domestic,Luxury,Flight,4,8,Completed,UPI,212548,5,10627,201921,2.0
+TRV00105,2025-09-03,2025-11-12,43,Female,Singapore,Singapore,International,Family,Bus,6,3,Completed,Credit Card,939103,10,93910,845193,
+TRV00853,2025-09-03,2025-12-06,40,Female,Mumbai,India,Domestic,Family,Car,3,10,Completed,Credit Card,95341,5,4767,90574,5.0
+TRV00474,2025-09-05,2025-12-31,30,Female,Kerala,India,Domestic,Budget,Train,1,14,Confirmed,Cash,22359,5,1118,21241,3.0
+TRV00254,2025-09-06,2026-01-22,60,Male,Switzerland,Switzerland,International,Couple,Car,4,6,Cancelled,Credit Card,134954,0,0,134954,4.0
+TRV00461,2025-09-06,2025-09-17,46,Male,Jaipur,India,Domestic,Budget,Bus,4,10,Cancelled,Debit Card,69603,10,6960,62643,2.0
+TRV00588,2025-09-09,2026-02-15,28,Female,Manali,India,Domestic,Couple,Flight,6,4,Confirmed,Credit Card,285512,10,28551,256961,4.0
+TRV00594,2025-09-09,2026-02-21,30,Female,Thailand,Thailand,International,Solo,Flight,6,12,Confirmed,UPI,572427,5,28621,543806,3.0
+TRV00484,2025-09-10,2026-01-05,63,Female,Kashmir,India,Domestic,Adventure,Train,4,6,Completed,UPI,184370,0,0,184370,5.0
+TRV00931,2025-09-11,2025-11-17,52,Female,Bali,Indonesia,International,Budget,Flight,4,10,Completed,Net Banking,108547,0,0,108547,2.0
+TRV00219,2025-09-12,2025-10-06,31,Female,Udaipur,India,Domestic,Luxury,Flight,1,14,Pending,Debit Card,61670,10,6167,55503,3.0
+TRV00450,2025-09-14,2025-10-25,57,Male,Manali,India,Domestic,Budget,Flight,2,13,Completed,UPI,50923,10,5092,45831,5.0
+TRV00316,2025-09-15,2026-01-08,49,Female,London,United Kingdom,International,Family,Car,2,13,Completed,UPI,172650,10,17265,155385,5.0
+TRV00753,2025-09-16,2026-02-07,51,Female,Thailand,Thailand,International,Family,Flight,2,6,Completed,UPI,135822,5,6791,129031,3.0
+TRV00251,2025-09-17,2026-01-05,52,Male,Udaipur,India,Domestic,Couple,Bus,4,7,Confirmed,UPI,100901,10,10090,90811,4.0
+TRV00724,2025-09-18,2026-03-09,31,Female,Goa,India,Domestic,Budget,Flight,6,8,Confirmed,Net Banking,144586,0,0,144586,1.0
+TRV00149,2025-09-19,2025-10-18,34,Female,Mumbai,India,Domestic,Couple,Train,6,6,Confirmed,UPI,139271,0,0,139271,4.0
+TRV00195,2025-09-21,2025-10-19,32,Male,Udaipur,India,Domestic,Luxury,Flight,3,11,Completed,Credit Card,102247,15,15337,86910,5.0
+TRV00559,2025-09-22,2025-09-30,55,Female,Thailand,Thailand,International,Adventure,Flight,6,4,Completed,Debit Card,890002,10,89000,801002,4.0
+TRV00811,2025-09-24,2025-12-22,38,Male,Mumbai,India,Domestic,Solo,Flight,1,13,Confirmed,UPI,42316,10,4232,38084,4.0
+TRV00942,2025-09-25,2025-12-08,46,Female,Jaipur,India,Domestic,Couple,Flight,6,5,Confirmed,Debit Card,312881,10,31288,281593,4.0
+TRV00064,2025-09-26,2026-01-07,44,Male,Mumbai,India,Domestic,Solo,Train,1,12,Pending,Cash,32589,10,3259,29330,2.0
+TRV00933,2025-09-27,2026-02-05,63,Male,Jaipur,India,Domestic,Family,Train,5,2,Confirmed,Debit Card,144921,10,14492,130429,
+TRV00293,2025-09-28,2025-12-23,22,Male,Manali,India,Domestic,Solo,Train,1,12,Confirmed,UPI,18766,15,2815,15951,5.0
+TRV00681,2025-09-29,2025-12-24,42,Other,Bali,Indonesia,International,Adventure,Car,6,11,Cancelled,Credit Card,608108,10,60811,547297,5.0
+TRV00987,2025-09-29,2026-02-14,26,Male,Mumbai,India,Domestic,Couple,Bus,4,14,Confirmed,Net Banking,128290,10,12829,115461,3.0
+TRV00466,2025-10-01,2025-12-24,38,Female,Switzerland,Switzerland,International,Luxury,Train,4,2,Completed,Net Banking,712705,0,0,712705,4.0
+TRV00364,2025-10-03,2025-11-02,62,Male,Bali,Indonesia,International,Couple,Flight,4,12,Completed,UPI,316432,0,0,316432,
+TRV00049,2025-10-03,2026-02-13,48,Female,Goa,India,Domestic,Family,Train,3,11,Completed,Credit Card,109086,15,16363,92723,2.0
+TRV00787,2025-10-04,2026-01-11,39,Male,Kerala,India,Domestic,Solo,Flight,1,3,Completed,Net Banking,22079,20,4416,17663,2.0
+TRV00924,2025-10-05,2025-10-13,33,Male,Kerala,India,Domestic,Family,Bus,2,12,Completed,UPI,43456,10,4346,39110,3.0
+TRV00119,2025-10-05,2025-12-26,22,Male,Udaipur,India,Domestic,Couple,Bus,4,13,Completed,Net Banking,218931,0,0,218931,3.0
+TRV00672,2025-10-06,2025-11-17,54,Female,Mumbai,India,Domestic,Solo,Flight,1,7,Confirmed,Debit Card,32928,10,3293,29635,4.0
+TRV00021,2025-10-08,2026-03-13,46,Female,Kashmir,India,Domestic,Luxury,Flight,6,8,Confirmed,UPI,268529,0,0,268529,3.0
+TRV00051,2025-10-08,2025-12-04,37,Female,Kerala,India,Domestic,Solo,Train,5,8,Confirmed,UPI,200708,0,0,200708,4.0
+TRV00997,2025-10-10,2025-11-24,22,Male,Andaman,India,Domestic,Adventure,Car,5,7,Completed,UPI,163856,15,24578,139278,2.0
+TRV00308,2025-10-11,2025-10-31,22,Female,Switzerland,Switzerland,International,Luxury,Flight,1,1,Cancelled,Net Banking,96177,10,9618,86559,5.0
+TRV00720,2025-10-11,2025-10-24,55,Male,Switzerland,Switzerland,International,Family,Train,6,10,Completed,Cash,1006538,10,100654,905884,5.0
+TRV00031,2025-10-14,2026-02-19,63,Female,Mumbai,India,Domestic,Adventure,Train,2,14,Completed,Credit Card,74888,15,11233,63655,4.0
+TRV00946,2025-10-15,2026-04-11,61,Female,Udaipur,India,Domestic,Couple,Flight,4,4,Confirmed,Debit Card,137394,0,0,137394,5.0
+TRV00809,2025-10-16,2026-02-23,43,Male,Udaipur,India,Domestic,Budget,Flight,4,10,Pending,Net Banking,113392,10,11339,102053,4.0
+TRV00887,2025-10-21,2025-10-28,35,Male,Kerala,India,Domestic,Couple,Flight,5,1,Confirmed,Debit Card,188252,5,9413,178839,4.0
+TRV00006,2025-10-24,2025-12-12,48,Male,Singapore,Singapore,International,Couple,Train,1,9,Confirmed,UPI,121355,20,24271,97084,5.0
+TRV00823,2025-10-24,2026-02-26,46,Female,Thailand,Thailand,International,Budget,Train,3,5,Confirmed,UPI,213931,5,10697,203234,4.0
+TRV00848,2025-10-25,2025-11-23,47,Male,Kerala,India,Domestic,Budget,Car,1,2,Confirmed,UPI,13886,0,0,13886,5.0
+TRV00754,2025-10-26,2026-01-05,50,Female,Goa,India,Domestic,Luxury,Flight,4,10,Pending,Debit Card,263153,0,0,263153,
+TRV00367,2025-10-28,2026-03-05,47,Male,Jaipur,India,Domestic,Solo,Train,2,14,Completed,Debit Card,42413,15,6362,36051,5.0
+TRV00179,2025-10-31,2026-03-03,20,Female,Andaman,India,Domestic,Adventure,Car,2,1,Completed,UPI,21680,5,1084,20596,5.0
+TRV00578,2025-11-01,2025-12-25,47,Male,Dubai,UAE,International,Budget,Train,1,3,Completed,Cash,80498,0,0,80498,5.0
+TRV00551,2025-11-02,2026-01-21,31,Female,Andaman,India,Domestic,Budget,Car,5,9,Completed,Credit Card,159388,5,7969,151419,5.0
+TRV00836,2025-11-03,2026-01-25,50,Male,Dubai,UAE,International,Family,Car,3,14,Confirmed,Cash,296802,10,29680,267122,3.0
+TRV00175,2025-11-06,2026-01-03,42,Male,Paris,France,International,Family,Train,2,4,Cancelled,UPI,318531,10,31853,286678,
+TRV00843,2025-11-06,2026-03-03,40,Male,Mumbai,India,Domestic,Couple,Flight,2,1,Completed,Debit Card,89670,15,13450,76220,2.0
+TRV00642,2025-11-12,2026-02-05,48,Male,Kerala,India,Domestic,Adventure,Train,2,7,Completed,UPI,88958,15,13344,75614,4.0
+TRV00622,2025-11-12,2026-04-22,26,Female,Andaman,India,Domestic,Couple,Flight,1,3,Completed,UPI,48653,5,2433,46220,5.0
+TRV00512,2025-11-14,2025-12-31,25,Male,Maldives,Maldives,International,Luxury,Flight,1,1,Completed,Credit Card,72671,0,0,72671,4.0
+TRV00683,2025-11-15,2026-03-08,45,Male,Manali,India,Domestic,Family,Car,5,8,Completed,UPI,172261,5,8613,163648,2.0
+TRV00804,2025-11-15,2026-02-01,33,Female,Goa,India,Domestic,Luxury,Bus,2,3,Confirmed,Credit Card,53684,15,8053,45631,
+TRV00676,2025-11-15,2026-01-27,63,Female,Udaipur,India,Domestic,Budget,Flight,3,4,Pending,UPI,93216,15,13982,79234,4.0
+TRV00591,2025-11-15,2026-03-09,34,Female,Kerala,India,Domestic,Budget,Train,3,3,Completed,Credit Card,79848,0,0,79848,
+TRV00034,2025-11-15,2026-03-27,44,Female,Andaman,India,Domestic,Solo,Bus,6,11,Confirmed,Net Banking,263966,10,26397,237569,5.0
+TRV00173,2025-11-15,2026-01-05,24,Male,Mumbai,India,Domestic,Budget,Bus,2,7,Completed,UPI,50544,20,10109,40435,3.0
+TRV00757,2025-11-16,2026-01-26,30,Female,Goa,India,Domestic,Couple,Car,4,12,Completed,UPI,218096,5,10905,207191,5.0
+TRV00014,2025-11-17,2025-11-26,19,Female,Maldives,Maldives,International,Couple,Flight,2,9,Completed,UPI,302070,15,45310,256760,
+TRV00749,2025-11-18,2026-03-30,25,Female,Thailand,Thailand,International,Luxury,Train,1,7,Cancelled,UPI,162880,10,16288,146592,3.0
+TRV00798,2025-11-18,2026-03-22,38,Female,London,United Kingdom,International,Solo,Train,6,7,Confirmed,Debit Card,585632,0,0,585632,3.0
+TRV00247,2025-11-18,2026-03-20,62,Female,Udaipur,India,Domestic,Solo,Train,6,4,Confirmed,UPI,135407,15,20311,115096,3.0
+TRV00369,2025-11-18,2026-02-05,62,Male,Udaipur,India,Domestic,Adventure,Train,3,3,Completed,Cash,94650,5,4732,89918,2.0
+TRV00850,2025-11-19,2026-03-23,58,Female,Kerala,India,Domestic,Family,Flight,5,6,Pending,UPI,147895,0,0,147895,4.0
+TRV00615,2025-11-19,2025-12-06,54,Female,Thailand,Thailand,International,Luxury,Train,5,6,Completed,Credit Card,755276,10,75528,679748,
+TRV00137,2025-11-21,2025-12-26,45,Male,Kashmir,India,Domestic,Adventure,Car,2,7,Confirmed,Credit Card,42140,15,6321,35819,5.0
+TRV00697,2025-11-22,2026-04-20,22,Female,London,United Kingdom,International,Budget,Car,3,8,Completed,UPI,174893,15,26234,148659,5.0
+TRV00643,2025-11-24,2025-12-31,23,Female,Kerala,India,Domestic,Luxury,Train,5,1,Confirmed,Net Banking,87485,10,8748,78737,5.0
+TRV00547,2025-11-25,2026-04-09,49,Female,Paris,France,International,Couple,Flight,3,13,Confirmed,UPI,484847,0,0,484847,5.0
+TRV00189,2025-11-25,2026-03-23,30,Male,Kashmir,India,Domestic,Solo,Train,5,1,Cancelled,UPI,81110,15,12166,68944,5.0
+TRV00532,2025-11-27,2026-02-04,31,Male,Kashmir,India,Domestic,Family,Flight,1,3,Cancelled,Debit Card,12530,10,1253,11277,4.0
+TRV00691,2025-11-28,2026-05-15,27,Male,Paris,France,International,Adventure,Bus,2,5,Completed,Credit Card,86628,20,17326,69302,3.0
+TRV00917,2025-11-29,2026-02-14,27,Female,Bali,Indonesia,International,Couple,Flight,2,2,Completed,Debit Card,248988,10,24899,224089,5.0
+TRV00656,2025-11-29,2026-04-04,41,Female,Kashmir,India,Domestic,Budget,Bus,4,14,Confirmed,Credit Card,144976,10,14498,130478,4.0
+TRV00825,2025-11-30,2026-04-16,33,Female,Jaipur,India,Domestic,Adventure,Flight,6,8,Pending,UPI,175950,0,0,175950,5.0
+TRV00994,2025-12-01,2026-03-23,43,Male,London,United Kingdom,International,Budget,Flight,6,12,Completed,Credit Card,650995,15,97649,553346,4.0
+TRV00214,2025-12-02,2026-04-19,36,Male,Kashmir,India,Domestic,Adventure,Flight,5,12,Confirmed,UPI,136062,0,0,136062,5.0
+TRV00277,2025-12-03,2026-04-19,21,Male,Udaipur,India,Domestic,Solo,Bus,2,6,Confirmed,UPI,66730,10,6673,60057,3.0
+TRV00347,2025-12-05,2026-05-10,19,Female,Maldives,Maldives,International,Solo,Flight,2,7,Completed,Credit Card,207910,20,41582,166328,
+TRV00009,2025-12-06,2026-04-19,20,Female,Udaipur,India,Domestic,Luxury,Train,2,2,Confirmed,Cash,31675,0,0,31675,1.0
+TRV00121,2025-12-06,2026-02-17,46,Male,Andaman,India,Domestic,Family,Train,2,1,Confirmed,UPI,91746,0,0,91746,3.0
+TRV00389,2025-12-08,2026-05-01,47,Male,Goa,India,Domestic,Budget,Flight,5,5,Confirmed,Net Banking,70944,0,0,70944,3.0
+TRV00176,2025-12-09,2026-02-17,54,Female,Kashmir,India,Domestic,Solo,Flight,2,12,Pending,Credit Card,69003,5,3450,65553,3.0
+TRV00614,2025-12-09,2026-05-09,23,Female,Paris,France,International,Budget,Flight,1,5,Completed,Cash,25609,0,0,25609,4.0
+TRV00562,2025-12-09,2026-02-13,40,Male,Goa,India,Domestic,Luxury,Flight,5,2,Cancelled,Debit Card,52978,5,2649,50329,5.0
+TRV00774,2025-12-09,2026-04-01,25,Female,Kerala,India,Domestic,Budget,Train,1,13,Completed,Debit Card,30616,20,6123,24493,4.0
+TRV00136,2025-12-09,2026-03-08,20,Male,Goa,India,Domestic,Solo,Flight,3,8,Cancelled,UPI,115327,10,11533,103794,4.0
+TRV00610,2025-12-10,2026-01-26,61,Female,Dubai,UAE,International,Solo,Flight,2,2,Cancelled,Debit Card,179191,0,0,179191,3.0
+TRV00878,2025-12-10,2026-02-10,20,Female,Mumbai,India,Domestic,Budget,Flight,5,1,Completed,Debit Card,91636,0,0,91636,5.0
+TRV00226,2025-12-10,2026-03-15,29,Male,Kerala,India,Domestic,Solo,Bus,1,3,Confirmed,Credit Card,11254,0,0,11254,4.0
+TRV00321,2025-12-10,2026-06-02,47,Male,Udaipur,India,Domestic,Luxury,Train,5,1,Confirmed,Debit Card,195568,0,0,195568,
+TRV00992,2025-12-12,2026-05-19,35,Male,Bali,Indonesia,International,Solo,Flight,2,1,Completed,Cash,109230,15,16384,92846,5.0
+TRV00418,2025-12-12,2026-01-25,25,Female,Udaipur,India,Domestic,Family,Train,5,6,Completed,Credit Card,262462,15,39369,223093,5.0
+TRV00692,2025-12-16,2026-04-22,23,Female,Jaipur,India,Domestic,Budget,Car,1,3,Completed,Credit Card,25109,0,0,25109,5.0
+TRV00816,2025-12-18,2026-01-18,47,Female,Goa,India,Domestic,Adventure,Flight,6,14,Cancelled,Debit Card,156022,20,31204,124818,5.0
+TRV00725,2025-12-19,2026-01-09,20,Female,Manali,India,Domestic,Couple,Bus,6,9,Completed,Debit Card,171161,20,34232,136929,5.0
+TRV00122,2025-12-19,2025-12-31,41,Female,Goa,India,Domestic,Solo,Bus,1,1,Completed,Debit Card,15516,5,776,14740,1.0
+TRV00750,2025-12-19,2026-01-11,64,Male,Maldives,Maldives,International,Luxury,Bus,6,11,Confirmed,Credit Card,1055063,15,158259,896804,5.0
+TRV00841,2025-12-19,2026-03-26,55,Male,Andaman,India,Domestic,Budget,Flight,2,3,Completed,Cash,23094,10,2309,20785,3.0
+TRV00960,2025-12-21,2026-02-05,63,Female,Jaipur,India,Domestic,Couple,Car,4,12,Completed,Credit Card,225852,20,45170,180682,5.0
+TRV00609,2025-12-21,2026-04-27,32,Female,Mumbai,India,Domestic,Budget,Train,6,9,Completed,UPI,117595,10,11760,105835,4.0
+TRV00633,2025-12-23,2026-01-01,44,Female,Goa,India,Domestic,Budget,Bus,4,6,Completed,UPI,125936,10,12594,113342,1.0
+TRV00534,2025-12-25,2026-02-08,32,Female,Mumbai,India,Domestic,Adventure,Train,4,13,Confirmed,Debit Card,164285,0,0,164285,
+TRV00585,2025-12-27,2026-06-19,52,Female,Kerala,India,Domestic,Couple,Train,1,3,Confirmed,UPI,22633,5,1132,21501,4.0
+TRV00208,2025-12-27,2026-05-10,29,Female,Jaipur,India,Domestic,Budget,Bus,4,2,Completed,UPI,79715,5,3986,75729,4.0
+TRV00220,2025-12-31,2026-01-25,63,Female,Manali,India,Domestic,Solo,Bus,1,14,Cancelled,Debit Card,37035,15,5555,31480,5.0
+TRV00721,2026-01-02,2026-04-03,43,Male,Switzerland,Switzerland,International,Couple,Car,4,9,Completed,UPI,423014,15,63452,359562,5.0
+TRV00043,2026-01-03,2026-02-10,39,Female,Goa,India,Domestic,Budget,Bus,3,10,Confirmed,UPI,114242,0,0,114242,4.0
+TRV00282,2026-01-03,2026-02-16,35,Female,Jaipur,India,Domestic,Family,Bus,3,10,Confirmed,UPI,96628,20,19326,77302,3.0
+TRV00781,2026-01-04,2026-06-09,51,Female,Thailand,Thailand,International,Family,Flight,4,8,Completed,UPI,405616,0,0,405616,3.0
+TRV00729,2026-01-04,2026-03-26,56,Male,Kashmir,India,Domestic,Couple,Car,4,4,Completed,UPI,123825,0,0,123825,2.0
+TRV00017,2026-01-05,2026-04-09,45,Male,Dubai,UAE,International,Solo,Flight,3,9,Confirmed,Debit Card,257985,15,38698,219287,1.0
+TRV00730,2026-01-05,2026-01-23,47,Female,Udaipur,India,Domestic,Luxury,Car,3,5,Pending,UPI,156209,10,15621,140588,3.0
+TRV00768,2026-01-07,2026-03-05,50,Male,Goa,India,Domestic,Solo,Train,1,10,Confirmed,UPI,30145,10,3014,27131,3.0
+TRV00830,2026-01-07,2026-03-19,60,Male,Manali,India,Domestic,Luxury,Bus,4,6,Completed,Debit Card,112171,10,11217,100954,3.0
+TRV00634,2026-01-14,2026-02-20,29,Male,Andaman,India,Domestic,Family,Car,5,1,Completed,Net Banking,55511,20,11102,44409,5.0
+TRV00921,2026-01-14,2026-06-10,29,Female,Andaman,India,Domestic,Solo,Bus,6,13,Completed,Debit Card,274711,10,27471,247240,4.0
+TRV00797,2026-01-16,2026-04-04,42,Female,Mumbai,India,Domestic,Solo,Flight,1,12,Pending,Cash,23041,20,4608,18433,1.0
+TRV00065,2026-01-18,2026-07-02,18,Male,Mumbai,India,Domestic,Family,Flight,6,1,Cancelled,Net Banking,145856,10,14586,131270,
+TRV00605,2026-01-20,2026-06-30,22,Male,Mumbai,India,Domestic,Budget,Flight,2,10,Completed,Credit Card,69400,20,13880,55520,5.0
+TRV00351,2026-01-20,2026-06-11,64,Female,Udaipur,India,Domestic,Solo,Bus,4,1,Cancelled,UPI,87791,5,4390,83401,3.0
+TRV00570,2026-01-23,2026-03-19,56,Other,Andaman,India,Domestic,Luxury,Car,1,5,Pending,UPI,21332,15,3200,18132,4.0
+TRV00325,2026-01-24,2026-02-03,55,Female,Maldives,Maldives,International,Family,Flight,5,7,Completed,Net Banking,527932,15,79190,448742,4.0
+TRV00863,2026-01-27,2026-02-07,34,Female,Paris,France,International,Budget,Car,4,8,Confirmed,UPI,325149,10,32515,292634,3.0
+TRV00505,2026-01-28,2026-02-10,65,Female,Thailand,Thailand,International,Luxury,Bus,5,4,Completed,UPI,328012,10,32801,295211,4.0
+TRV00250,2026-01-29,2026-07-06,28,Male,Andaman,India,Domestic,Budget,Flight,6,7,Confirmed,Net Banking,167174,10,16717,150457,4.0
+TRV00791,2026-01-30,2026-05-10,32,Male,Bali,Indonesia,International,Adventure,Car,1,8,Confirmed,Net Banking,66792,10,6679,60113,4.0
+TRV00320,2026-01-31,2026-02-28,24,Female,Mumbai,India,Domestic,Luxury,Flight,4,6,Completed,Net Banking,67093,15,10064,57029,3.0
+TRV00537,2026-02-01,2026-04-08,43,Female,Udaipur,India,Domestic,Adventure,Flight,6,1,Cancelled,Credit Card,210435,0,0,210435,4.0
+TRV00045,2026-02-02,2026-06-09,21,Male,Jaipur,India,Domestic,Couple,Train,6,4,Cancelled,UPI,226200,10,22620,203580,3.0
+TRV00107,2026-02-04,2026-07-11,54,Male,Maldives,Maldives,International,Couple,Bus,6,11,Confirmed,Cash,965660,10,96566,869094,3.0
+TRV00314,2026-02-08,2026-02-17,62,Male,Kashmir,India,Domestic,Couple,Car,5,4,Completed,Debit Card,256190,10,25619,230571,4.0
+TRV00739,2026-02-08,2026-04-17,29,Female,Manali,India,Domestic,Adventure,Flight,6,10,Confirmed,Credit Card,286275,10,28628,257647,4.0
+TRV00476,2026-02-08,2026-03-06,23,Male,London,United Kingdom,International,Couple,Flight,5,1,Completed,UPI,170472,5,8524,161948,4.0
+TRV00448,2026-02-09,2026-03-05,34,Female,London,United Kingdom,International,Luxury,Train,1,12,Completed,UPI,144130,10,14413,129717,2.0
+TRV00333,2026-02-10,2026-03-18,27,Female,Manali,India,Domestic,Luxury,Bus,1,13,Pending,UPI,47120,15,7068,40052,2.0
+TRV00631,2026-02-10,2026-07-22,18,Female,London,United Kingdom,International,Budget,Train,2,8,Confirmed,Credit Card,188392,15,28259,160133,3.0
+TRV00979,2026-02-12,2026-03-04,50,Female,Manali,India,Domestic,Solo,Flight,3,7,Cancelled,UPI,61042,5,3052,57990,5.0
+TRV00386,2026-02-13,2026-03-29,43,Female,Switzerland,Switzerland,International,Couple,Flight,4,4,Cancelled,UPI,295006,10,29501,265505,4.0
+TRV00698,2026-02-14,2026-03-22,29,Female,Manali,India,Domestic,Luxury,Flight,4,14,Completed,Net Banking,160504,0,0,160504,4.0
+TRV00648,2026-02-15,2026-04-07,43,Female,Udaipur,India,Domestic,Budget,Train,1,11,Confirmed,Cash,38450,20,7690,30760,4.0
+TRV00616,2026-02-17,2026-05-19,33,Female,Maldives,Maldives,International,Adventure,Bus,1,12,Pending,Credit Card,121999,10,12200,109799,5.0
+TRV00300,2026-02-20,2026-06-23,34,Female,Kashmir,India,Domestic,Solo,Bus,1,9,Completed,UPI,39202,0,0,39202,4.0
+TRV00482,2026-02-21,2026-04-01,53,Male,Dubai,UAE,International,Luxury,Train,6,11,Completed,Net Banking,1189594,0,0,1189594,4.0
+TRV00859,2026-02-22,2026-07-12,49,Female,Kashmir,India,Domestic,Couple,Flight,2,8,Confirmed,UPI,69135,10,6914,62221,4.0
+TRV00956,2026-02-23,2026-03-10,25,Female,Goa,India,Domestic,Couple,Train,6,1,Confirmed,Credit Card,178745,10,17874,160871,3.0
+TRV00292,2026-02-24,2026-07-26,65,Male,Thailand,Thailand,International,Budget,Train,5,3,Completed,Debit Card,125196,5,6260,118936,5.0
+TRV00029,2026-02-26,2026-05-31,37,Male,London,United Kingdom,International,Family,Flight,5,4,Confirmed,Net Banking,571243,5,28562,542681,3.0
+TRV00125,2026-03-01,2026-06-10,25,Male,Dubai,UAE,International,Solo,Train,6,11,Confirmed,UPI,411322,0,0,411322,5.0
+TRV00446,2026-03-02,2026-06-13,18,Female,Manali,India,Domestic,Budget,Car,6,11,Confirmed,Debit Card,183442,10,18344,165098,4.0
+TRV00619,2026-03-03,2026-05-24,44,Male,Mumbai,India,Domestic,Family,Flight,6,11,Completed,Cash,337598,5,16880,320718,4.0
+TRV00910,2026-03-06,2026-06-05,59,Male,Jaipur,India,Domestic,Solo,Flight,2,1,Confirmed,Credit Card,24554,10,2455,22099,2.0
+TRV00131,2026-03-06,2026-04-04,48,Female,Bali,Indonesia,International,Adventure,Train,1,12,Confirmed,UPI,91958,20,18392,73566,4.0
+TRV00686,2026-03-07,2026-03-24,37,Female,Manali,India,Domestic,Couple,Flight,5,5,Completed,Net Banking,119075,10,11908,107167,5.0
+TRV00817,2026-03-07,2026-04-24,52,Female,Bali,Indonesia,International,Solo,Bus,5,1,Completed,UPI,98156,10,9816,88340,5.0
+TRV00824,2026-03-09,2026-07-19,56,Male,Singapore,Singapore,International,Budget,Train,6,6,Completed,Credit Card,391387,0,0,391387,2.0
+TRV00690,2026-03-09,2026-06-28,45,Male,Paris,France,International,Family,Flight,4,10,Completed,UPI,210859,0,0,210859,4.0
+TRV00577,2026-03-13,2026-03-23,22,Female,Thailand,Thailand,International,Budget,Train,1,13,Completed,Cash,31545,15,4732,26813,2.0
+TRV00100,2026-03-15,2026-05-28,29,Female,Jaipur,India,Domestic,Family,Flight,3,9,Completed,UPI,68032,0,0,68032,
+TRV00260,2026-03-16,2026-04-22,51,Male,Paris,France,International,Family,Flight,6,2,Completed,Cash,405881,0,0,405881,2.0
+TRV00294,2026-03-21,2026-05-13,39,Male,Paris,France,International,Budget,Flight,6,7,Confirmed,Credit Card,510768,5,25538,485230,4.0
+TRV00330,2026-03-21,2026-07-26,49,Female,Singapore,Singapore,International,Luxury,Flight,5,14,Confirmed,Net Banking,583001,10,58300,524701,4.0
+TRV00183,2026-03-21,2026-09-11,56,Female,Mumbai,India,Domestic,Family,Flight,5,5,Confirmed,Debit Card,158007,0,0,158007,5.0
+TRV00736,2026-03-22,2026-08-18,27,Male,Kerala,India,Domestic,Adventure,Car,3,13,Confirmed,Net Banking,124009,15,18601,105408,4.0
+TRV00695,2026-03-22,2026-04-07,23,Male,Andaman,India,Domestic,Family,Flight,6,7,Completed,UPI,137750,10,13775,123975,5.0
+TRV00148,2026-03-23,2026-05-21,63,Female,Dubai,UAE,International,Budget,Car,5,4,Confirmed,UPI,234560,10,23456,211104,4.0
+TRV00839,2026-03-27,2026-05-31,31,Male,Goa,India,Domestic,Adventure,Car,3,10,Completed,Debit Card,110002,5,5500,104502,3.0
+TRV00689,2026-03-28,2026-04-24,30,Female,Maldives,Maldives,International,Adventure,Flight,5,13,Cancelled,UPI,199538,5,9977,189561,3.0
+TRV00193,2026-03-30,2026-05-08,38,Male,Jaipur,India,Domestic,Adventure,Flight,3,14,Completed,Net Banking,160035,0,0,160035,3.0
+TRV00937,2026-03-31,2026-05-28,23,Female,Mumbai,India,Domestic,Solo,Train,5,5,Completed,UPI,168614,20,33723,134891,5.0
+TRV00742,2026-03-31,2026-09-01,45,Female,Andaman,India,Domestic,Couple,Bus,5,10,Completed,UPI,177047,10,17705,159342,5.0
+TRV00024,2026-04-02,2026-08-30,53,Male,Mumbai,India,Domestic,Couple,Flight,5,3,Pending,Net Banking,146919,5,7346,139573,4.0
+TRV00800,2026-04-02,2026-04-15,61,Female,Udaipur,India,Domestic,Budget,Flight,2,7,Confirmed,Net Banking,62155,20,12431,49724,4.0
+TRV00238,2026-04-04,2026-08-29,60,Male,Dubai,UAE,International,Solo,Flight,2,6,Completed,Cash,167452,0,0,167452,3.0
+TRV00875,2026-04-05,2026-07-27,58,Female,Mumbai,India,Domestic,Solo,Flight,6,2,Confirmed,UPI,141052,5,7053,133999,5.0
+TRV00573,2026-04-07,2026-05-03,34,Female,Kerala,India,Domestic,Family,Train,5,1,Completed,Credit Card,105070,10,10507,94563,2.0
+TRV00903,2026-04-08,2026-06-03,44,Female,Kerala,India,Domestic,Luxury,Flight,3,3,Confirmed,UPI,169358,5,8468,160890,4.0
+TRV00715,2026-04-08,2026-07-29,64,Other,Jaipur,India,Domestic,Couple,Train,1,13,Completed,Net Banking,37884,0,0,37884,4.0
+TRV00625,2026-04-10,2026-08-04,31,Male,Mumbai,India,Domestic,Luxury,Car,4,6,Confirmed,Net Banking,220550,0,0,220550,3.0
+TRV00491,2026-04-10,2026-06-06,57,Male,Mumbai,India,Domestic,Budget,Train,5,7,Confirmed,UPI,109868,0,0,109868,3.0
+TRV00460,2026-04-10,2026-05-08,20,Male,Goa,India,Domestic,Family,Flight,3,14,Pending,Credit Card,71711,5,3586,68125,5.0
+TRV00728,2026-04-11,2026-05-22,50,Male,Goa,India,Domestic,Couple,Bus,4,6,Pending,UPI,134097,5,6705,127392,3.0
+TRV00317,2026-04-12,2026-09-15,45,Female,Udaipur,India,Domestic,Solo,Flight,1,2,Pending,UPI,18773,10,1877,16896,4.0
+TRV00935,2026-04-13,2026-06-09,38,Male,Mumbai,India,Domestic,Budget,Train,1,1,Confirmed,Credit Card,13481,0,0,13481,5.0
+TRV00326,2026-04-13,2026-09-15,34,Male,Udaipur,India,Domestic,Couple,Bus,4,3,Completed,Net Banking,190055,10,19006,171049,4.0
+TRV00112,2026-04-13,2026-07-10,35,Female,Manali,India,Domestic,Solo,Flight,5,4,Confirmed,UPI,96688,10,9669,87019,
+TRV00318,2026-04-14,2026-05-17,41,Male,Andaman,India,Domestic,Budget,Flight,6,13,Completed,Debit Card,245832,10,24583,221249,1.0
+TRV00670,2026-04-14,2026-06-22,29,Female,Kashmir,India,Domestic,Couple,Flight,1,4,Confirmed,UPI,34813,0,0,34813,5.0
+TRV00207,2026-04-14,2026-06-27,57,Male,Jaipur,India,Domestic,Solo,Train,4,10,Pending,UPI,86977,5,4349,82628,4.0
+TRV00157,2026-04-15,2026-06-23,44,Male,Udaipur,India,Domestic,Budget,Flight,5,11,Pending,UPI,103716,10,10372,93344,4.0
+TRV00851,2026-04-15,2026-08-02,43,Male,Paris,France,International,Budget,Flight,4,1,Pending,Credit Card,123347,0,0,123347,4.0
+TRV00067,2026-04-15,2026-08-26,18,Female,Jaipur,India,Domestic,Adventure,Flight,2,13,Completed,Credit Card,71362,15,10704,60658,5.0
+TRV00012,2026-04-16,2026-08-14,20,Male,Kerala,India,Domestic,Budget,Flight,4,9,Cancelled,UPI,145002,0,0,145002,4.0
+TRV00502,2026-04-17,2026-05-15,34,Female,Singapore,Singapore,International,Solo,Train,4,7,Confirmed,UPI,123715,5,6186,117529,4.0
+TRV00415,2026-04-17,2026-07-24,59,Male,Manali,India,Domestic,Solo,Bus,1,7,Completed,Net Banking,12501,10,1250,11251,4.0
+TRV00128,2026-04-18,2026-07-16,49,Male,Jaipur,India,Domestic,Solo,Flight,1,4,Confirmed,Credit Card,9373,15,1406,7967,3.0
+TRV00902,2026-04-19,2026-08-29,30,Female,Kerala,India,Domestic,Adventure,Flight,4,13,Completed,Credit Card,117220,10,11722,105498,4.0
+TRV00679,2026-04-21,2026-06-21,53,Female,Mumbai,India,Domestic,Family,Train,1,11,Completed,Credit Card,28378,5,1419,26959,4.0
+TRV00658,2026-04-24,2026-09-27,25,Female,Kerala,India,Domestic,Solo,Train,1,4,Confirmed,UPI,32534,10,3253,29281,5.0
+TRV00164,2026-04-24,2026-08-29,30,Male,Manali,India,Domestic,Family,Car,3,8,Completed,Credit Card,130151,15,19523,110628,5.0
+TRV00732,2026-04-25,2026-09-04,60,Female,Manali,India,Domestic,Luxury,Train,4,13,Confirmed,Debit Card,160641,0,0,160641,4.0
+TRV00766,2026-04-27,2026-09-20,53,Male,Maldives,Maldives,International,Solo,Flight,6,1,Completed,UPI,119806,0,0,119806,4.0
+TRV00082,2026-04-27,2026-08-21,57,Female,Udaipur,India,Domestic,Budget,Flight,6,7,Completed,UPI,93187,0,0,93187,5.0
+TRV00440,2026-04-28,2026-05-11,36,Male,Goa,India,Domestic,Budget,Train,1,8,Completed,UPI,33360,5,1668,31692,3.0
+TRV00281,2026-04-30,2026-09-11,63,Male,Bali,Indonesia,International,Luxury,Flight,5,5,Pending,Credit Card,655416,15,98312,557104,4.0
+TRV00996,2026-04-30,2026-05-20,37,Male,Manali,India,Domestic,Budget,Train,2,6,Confirmed,Debit Card,67680,15,10152,57528,2.0
+TRV00075,2026-05-02,2026-05-18,45,Female,Bali,Indonesia,International,Budget,Flight,2,14,Completed,Credit Card,210181,10,21018,189163,5.0
+TRV00198,2026-05-02,2026-08-22,65,Female,Mumbai,India,Domestic,Solo,Flight,2,5,Completed,Debit Card,44288,0,0,44288,4.0
+TRV00649,2026-05-04,2026-08-29,50,Male,Andaman,India,Domestic,Luxury,Bus,5,1,Completed,Net Banking,217274,5,10864,206410,2.0
+TRV00116,2026-05-05,2026-10-11,61,Male,Udaipur,India,Domestic,Couple,Car,2,1,Completed,Debit Card,44666,0,0,44666,4.0
+TRV00124,2026-05-05,2026-09-29,34,Male,Udaipur,India,Domestic,Couple,Car,2,6,Cancelled,Debit Card,73609,15,11041,62568,3.0
+TRV00070,2026-05-06,2026-09-20,57,Female,Udaipur,India,Domestic,Luxury,Train,1,14,Pending,UPI,37151,20,7430,29721,4.0
+TRV00073,2026-05-07,2026-07-30,34,Female,Udaipur,India,Domestic,Family,Flight,2,14,Cancelled,Debit Card,124077,15,18612,105465,
+TRV00587,2026-05-08,2026-09-19,59,Male,Maldives,Maldives,International,Solo,Train,1,6,Completed,UPI,55055,0,0,55055,4.0
+TRV00058,2026-05-09,2026-08-14,51,Female,Bali,Indonesia,International,Family,Train,2,11,Completed,Debit Card,170990,10,17099,153891,5.0
+TRV00801,2026-05-09,2026-10-25,58,Male,Kashmir,India,Domestic,Family,Bus,6,11,Completed,Debit Card,185537,10,18554,166983,3.0
+TRV00424,2026-05-09,2026-05-17,25,Female,Andaman,India,Domestic,Luxury,Bus,2,5,Confirmed,Net Banking,38954,10,3895,35059,5.0
+TRV00019,2026-05-09,2026-11-04,48,Male,Switzerland,Switzerland,International,Budget,Train,4,8,Cancelled,Debit Card,204858,0,0,204858,3.0
+TRV00688,2026-05-11,2026-05-30,27,Male,Jaipur,India,Domestic,Luxury,Train,5,5,Confirmed,Debit Card,286162,5,14308,271854,4.0
+TRV00040,2026-05-14,2026-10-28,56,Male,Kashmir,India,Domestic,Solo,Flight,6,11,Completed,Credit Card,191515,0,0,191515,3.0
+TRV00350,2026-05-15,2026-07-14,21,Female,Goa,India,Domestic,Adventure,Bus,6,1,Confirmed,Credit Card,181680,5,9084,172596,4.0
+TRV00141,2026-05-16,2026-07-29,56,Male,Switzerland,Switzerland,International,Couple,Train,1,5,Completed,Debit Card,108061,0,0,108061,4.0
+TRV00542,2026-05-17,2026-10-13,53,Female,Mumbai,India,Domestic,Luxury,Bus,4,9,Completed,Net Banking,185305,15,27796,157509,4.0
+TRV00855,2026-05-17,2026-07-21,29,Female,Singapore,Singapore,International,Solo,Train,1,13,Confirmed,Cash,97522,5,4876,92646,5.0
+TRV00089,2026-05-18,2026-06-11,38,Male,Andaman,India,Domestic,Solo,Train,1,9,Completed,Net Banking,27327,10,2733,24594,3.0
+TRV00871,2026-05-18,2026-06-19,55,Male,Udaipur,India,Domestic,Budget,Train,5,13,Cancelled,Debit Card,119692,10,11969,107723,4.0
+TRV00880,2026-05-20,2026-09-30,41,Female,Kerala,India,Domestic,Adventure,Bus,2,2,Confirmed,Net Banking,28950,5,1448,27502,4.0
+TRV00916,2026-05-21,2026-09-28,27,Male,Andaman,India,Domestic,Family,Bus,1,5,Cancelled,Debit Card,34405,5,1720,32685,4.0
+TRV00803,2026-05-21,2026-10-31,22,Male,Manali,India,Domestic,Adventure,Bus,4,7,Completed,Credit Card,68185,5,3409,64776,5.0
+TRV00152,2026-05-25,2026-08-19,27,Female,Jaipur,India,Domestic,Adventure,Flight,5,9,Confirmed,UPI,209288,10,20929,188359,1.0
+TRV00682,2026-05-25,2026-06-14,32,Male,Kerala,India,Domestic,Adventure,Bus,4,10,Confirmed,UPI,221790,10,22179,199611,4.0
+TRV00499,2026-05-25,2026-06-20,53,Female,Kashmir,India,Domestic,Adventure,Flight,2,6,Completed,UPI,37705,0,0,37705,4.0
+TRV00493,2026-05-26,2026-07-02,43,Female,Manali,India,Domestic,Budget,Flight,5,3,Confirmed,Net Banking,59248,20,11850,47398,5.0
+TRV00966,2026-05-27,2026-09-10,28,Male,Kashmir,India,Domestic,Family,Flight,1,1,Cancelled,UPI,21454,10,2145,19309,4.0
+TRV00629,2026-05-27,2026-07-17,45,Male,Paris,France,International,Solo,Flight,1,9,Confirmed,Net Banking,38498,20,7700,30798,4.0
+TRV00526,2026-05-27,2026-08-17,20,Male,Kashmir,India,Domestic,Budget,Flight,2,1,Cancelled,Credit Card,17640,20,3528,14112,
+TRV00111,2026-05-28,2026-09-02,22,Male,Goa,India,Domestic,Budget,Flight,4,4,Completed,UPI,93030,5,4652,88378,3.0
+TRV00598,2026-05-28,2026-07-30,19,Male,Kerala,India,Domestic,Solo,Train,6,7,Completed,Debit Card,203355,15,30503,172852,3.0
+TRV00639,2026-05-28,2026-07-14,34,Male,Switzerland,Switzerland,International,Budget,Flight,1,12,Completed,UPI,29514,5,1476,28038,3.0
+TRV00632,2026-05-30,2026-10-26,60,Female,Mumbai,India,Domestic,Couple,Bus,2,9,Confirmed,UPI,59341,0,0,59341,2.0
+TRV00595,2026-06-01,2026-08-22,65,Female,Singapore,Singapore,International,Family,Flight,5,13,Completed,Net Banking,258596,0,0,258596,5.0
+TRV00144,2026-06-02,2026-09-19,30,Male,Dubai,UAE,International,Luxury,Train,3,6,Completed,Debit Card,566387,20,113277,453110,4.0
+TRV00001,2026-06-02,2026-07-26,48,Male,Bali,Indonesia,International,Solo,Flight,5,5,Completed,UPI,309378,10,30938,278440,2.0
+TRV00889,2026-06-09,2026-10-19,47,Female,Mumbai,India,Domestic,Budget,Car,2,9,Confirmed,UPI,41597,15,6240,35357,5.0
+TRV00827,2026-06-09,2026-10-25,55,Male,Udaipur,India,Domestic,Budget,Car,2,10,Confirmed,UPI,46699,5,2335,44364,2.0
+TRV00113,2026-06-10,2026-09-17,22,Female,Manali,India,Domestic,Solo,Bus,2,6,Pending,Debit Card,61940,0,0,61940,
+TRV00079,2026-06-11,2026-07-28,44,Male,Udaipur,India,Domestic,Family,Flight,3,5,Cancelled,Credit Card,65466,0,0,65466,5.0
+TRV00094,2026-06-12,2026-08-16,19,Female,Udaipur,India,Domestic,Solo,Flight,1,14,Completed,Net Banking,21986,0,0,21986,3.0
+TRV00908,2026-06-13,2026-09-19,43,Male,Manali,India,Domestic,Couple,Flight,6,10,Completed,UPI,186500,10,18650,167850,3.0
+TRV00645,2026-06-14,2026-07-20,28,Male,Kerala,India,Domestic,Solo,Flight,1,2,Completed,Credit Card,27310,0,0,27310,
+TRV00068,2026-06-14,2026-08-19,61,Male,Dubai,UAE,International,Couple,Car,6,3,Pending,Cash,592447,20,118489,473958,3.0
+TRV00371,2026-06-14,2026-09-25,32,Male,Goa,India,Domestic,Couple,Flight,3,3,Pending,UPI,136792,0,0,136792,2.0
+TRV00673,2026-06-15,2026-10-15,23,Female,Bali,Indonesia,International,Solo,Flight,6,8,Completed,UPI,243927,10,24393,219534,5.0
+TRV00799,2026-06-16,2026-09-28,49,Male,Goa,India,Domestic,Budget,Car,6,2,Confirmed,Debit Card,77347,20,15469,61878,1.0
+TRV00387,2026-06-18,2026-09-11,42,Female,Maldives,Maldives,International,Couple,Flight,6,10,Confirmed,Debit Card,937998,10,93800,844198,3.0
+TRV00999,2026-06-19,2026-11-30,58,Male,Thailand,Thailand,International,Luxury,Car,4,13,Pending,Credit Card,734491,10,73449,661042,4.0
+TRV00663,2026-06-21,2026-10-28,35,Female,Udaipur,India,Domestic,Budget,Bus,6,7,Completed,Net Banking,135331,5,6767,128564,3.0
+TRV00857,2026-06-22,2026-07-09,25,Female,Andaman,India,Domestic,Couple,Train,4,13,Completed,UPI,153551,0,0,153551,4.0
+TRV00200,2026-06-23,2026-11-28,38,Female,Udaipur,India,Domestic,Adventure,Flight,1,13,Completed,UPI,46275,10,4628,41647,4.0
+TRV00272,2026-06-26,2026-08-23,61,Female,Kerala,India,Domestic,Adventure,Flight,1,3,Completed,UPI,21518,10,2152,19366,4.0
+TRV00572,2026-06-28,2026-10-27,64,Female,Kashmir,India,Domestic,Luxury,Car,6,14,Completed,Debit Card,251953,15,37793,214160,
+TRV00339,2026-06-29,2026-11-17,46,Male,Andaman,India,Domestic,Couple,Flight,5,11,Completed,Debit Card,133487,5,6674,126813,4.0
+TRV00329,2026-06-30,2026-10-12,30,Female,Goa,India,Domestic,Adventure,Flight,1,10,Pending,UPI,46171,10,4617,41554,4.0
+TRV00746,2026-07-01,2026-10-25,39,Female,Andaman,India,Domestic,Luxury,Car,5,11,Completed,Debit Card,108042,5,5402,102640,3.0
+TRV00243,2026-07-01,2026-07-11,38,Male,Manali,India,Domestic,Family,Flight,2,11,Confirmed,Debit Card,46572,10,4657,41915,4.0
+TRV00153,2026-07-02,2026-07-15,37,Male,Udaipur,India,Domestic,Luxury,Bus,4,4,Completed,UPI,169522,15,25428,144094,5.0
+TRV00671,2026-07-02,2026-10-17,44,Male,Jaipur,India,Domestic,Solo,Flight,6,9,Completed,UPI,104225,20,20845,83380,4.0
+TRV00161,2026-07-02,2026-09-30,41,Male,Bali,Indonesia,International,Budget,Train,6,13,Confirmed,Debit Card,619262,0,0,619262,
+TRV00360,2026-07-03,2026-10-16,39,Male,Kashmir,India,Domestic,Budget,Flight,3,6,Confirmed,UPI,59856,5,2993,56863,
+TRV00186,2026-07-04,2026-10-12,61,Female,Goa,India,Domestic,Family,Flight,2,1,Confirmed,Net Banking,85079,0,0,85079,
+TRV00849,2026-07-05,2026-08-26,62,Female,Udaipur,India,Domestic,Adventure,Train,6,3,Completed,UPI,169230,15,25384,143846,5.0
+TRV00667,2026-07-07,2026-10-25,30,Male,Kerala,India,Domestic,Solo,Train,4,11,Confirmed,UPI,112045,0,0,112045,
+TRV00981,2026-07-07,2026-07-26,32,Female,Jaipur,India,Domestic,Couple,Train,4,4,Confirmed,UPI,69331,5,3467,65864,3.0
+TRV00506,2026-07-07,2026-08-21,25,Female,Jaipur,India,Domestic,Family,Flight,2,8,Cancelled,UPI,33664,10,3366,30298,4.0
+TRV00035,2026-07-08,2026-07-21,39,Female,Dubai,UAE,International,Couple,Bus,6,12,Completed,Net Banking,321046,10,32105,288941,3.0
+TRV00517,2026-07-09,2026-10-29,36,Other,Singapore,Singapore,International,Budget,Flight,1,1,Confirmed,UPI,92422,15,13863,78559,4.0
+TRV00336,2026-07-10,2026-12-09,58,Male,Jaipur,India,Domestic,Budget,Flight,6,8,Confirmed,UPI,84821,5,4241,80580,4.0
+TRV00331,2026-07-12,2026-11-25,34,Female,Mumbai,India,Domestic,Budget,Flight,2,12,Confirmed,Credit Card,49822,0,0,49822,
+TRV00062,2026-07-13,2026-11-30,32,Female,Andaman,India,Domestic,Family,Flight,1,8,Confirmed,Cash,55654,15,8348,47306,2.0
+TRV00977,2026-07-14,2026-10-20,30,Female,Jaipur,India,Domestic,Solo,Train,4,13,Completed,Credit Card,90221,10,9022,81199,4.0
+TRV00909,2026-07-14,2026-10-14,64,Female,Manali,India,Domestic,Couple,Flight,4,2,Confirmed,Credit Card,64379,15,9657,54722,
+TRV00564,2026-07-19,2026-09-20,35,Male,Kerala,India,Domestic,Adventure,Flight,6,8,Completed,UPI,276255,0,0,276255,2.0
+TRV00978,2026-07-20,2026-10-24,36,Male,Udaipur,India,Domestic,Couple,Bus,5,4,Confirmed,UPI,268986,5,13449,255537,4.0
+TRV00653,2026-07-22,2026-11-06,40,Male,Jaipur,India,Domestic,Budget,Flight,5,13,Confirmed,Credit Card,174768,10,17477,157291,4.0
+TRV00812,2026-07-24,2027-01-17,32,Female,Jaipur,India,Domestic,Couple,Flight,3,12,Completed,UPI,155311,10,15531,139780,2.0
+TRV00584,2026-07-24,2026-12-16,45,Male,Maldives,Maldives,International,Luxury,Flight,1,13,Confirmed,Credit Card,181740,15,27261,154479,5.0
+TRV00696,2026-07-25,2026-08-05,36,Male,Kerala,India,Domestic,Luxury,Train,4,5,Completed,Debit Card,212687,10,21269,191418,5.0
+TRV00498,2026-07-27,2026-10-19,40,Female,Mumbai,India,Domestic,Adventure,Flight,1,12,Completed,Cash,55319,20,11064,44255,4.0
+TRV00988,2026-07-29,2026-09-13,55,Female,Andaman,India,Domestic,Solo,Flight,4,12,Completed,UPI,117601,15,17640,99961,5.0
+TRV00554,2026-07-29,2026-10-18,42,Female,Jaipur,India,Domestic,Luxury,Flight,2,10,Pending,Cash,101642,0,0,101642,5.0
+TRV00962,2026-07-30,2026-10-24,40,Female,Switzerland,Switzerland,International,Budget,Flight,1,12,Cancelled,UPI,103733,10,10373,93360,3.0
+TRV00635,2026-07-31,2026-09-05,18,Female,Manali,India,Domestic,Solo,Train,6,1,Completed,Credit Card,44136,15,6620,37516,3.0
+TRV00181,2026-08-02,2026-12-07,28,Female,Maldives,Maldives,International,Luxury,Flight,3,7,Completed,UPI,431684,0,0,431684,3.0
+TRV00066,2026-08-05,2026-09-18,23,Male,Mumbai,India,Domestic,Budget,Flight,2,8,Confirmed,Debit Card,54883,5,2744,52139,3.0
+TRV00102,2026-08-05,2026-12-29,18,Female,Kerala,India,Domestic,Budget,Bus,1,6,Confirmed,UPI,33938,10,3394,30544,3.0
+TRV00936,2026-08-05,2027-01-19,51,Male,Mumbai,India,Domestic,Couple,Car,3,7,Cancelled,UPI,170780,10,17078,153702,4.0
+TRV00457,2026-08-06,2026-11-18,23,Other,Udaipur,India,Domestic,Luxury,Train,6,1,Cancelled,Net Banking,133583,5,6679,126904,4.0
+TRV00422,2026-08-06,2026-11-25,23,Male,Manali,India,Domestic,Luxury,Bus,1,14,Confirmed,Credit Card,60576,0,0,60576,5.0
+TRV00395,2026-08-07,2026-11-27,21,Male,Jaipur,India,Domestic,Couple,Flight,5,5,Confirmed,UPI,236521,10,23652,212869,4.0
+TRV00571,2026-08-07,2026-11-07,31,Female,Paris,France,International,Couple,Train,5,4,Completed,UPI,618055,0,0,618055,3.0
+TRV00717,2026-08-08,2026-08-20,23,Female,Kerala,India,Domestic,Luxury,Flight,3,5,Confirmed,Debit Card,153927,10,15393,138534,4.0
+TRV00980,2026-08-09,2026-11-09,20,Female,Switzerland,Switzerland,International,Couple,Train,6,7,Completed,Net Banking,901513,0,0,901513,3.0
+TRV00947,2026-08-09,2026-08-27,35,Female,Mumbai,India,Domestic,Adventure,Train,4,8,Completed,Credit Card,174965,0,0,174965,4.0
+TRV00313,2026-08-16,2026-12-17,45,Female,Jaipur,India,Domestic,Budget,Train,1,8,Completed,UPI,35045,20,7009,28036,5.0
+TRV00304,2026-08-16,2026-11-04,55,Male,Maldives,Maldives,International,Adventure,Flight,5,5,Completed,UPI,587100,10,58710,528390,5.0
+TRV00677,2026-08-16,2027-01-24,65,Other,Udaipur,India,Domestic,Solo,Train,5,14,Confirmed,Credit Card,209505,5,10475,199030,4.0
+TRV00883,2026-08-17,2026-09-16,65,Female,Kerala,India,Domestic,Luxury,Flight,3,12,Confirmed,Credit Card,82874,20,16575,66299,4.0
+TRV00218,2026-08-19,2026-09-18,29,Male,Bali,Indonesia,International,Couple,Flight,6,9,Confirmed,Credit Card,366973,15,55046,311927,2.0
+TRV00706,2026-08-19,2026-10-19,53,Male,Udaipur,India,Domestic,Couple,Car,1,6,Completed,Cash,38531,10,3853,34678,3.0
+TRV00174,2026-08-23,2026-11-28,27,Male,Switzerland,Switzerland,International,Couple,Flight,5,4,Confirmed,UPI,469550,10,46955,422595,
+TRV00771,2026-08-24,2026-10-13,31,Male,Kerala,India,Domestic,Adventure,Flight,2,5,Completed,UPI,49140,15,7371,41769,4.0
+TRV00212,2026-08-25,2026-12-20,64,Male,Kashmir,India,Domestic,Family,Flight,1,14,Completed,Net Banking,44575,10,4458,40117,5.0
+TRV00361,2026-08-28,2027-01-16,32,Female,Goa,India,Domestic,Budget,Car,4,1,Confirmed,UPI,34029,0,0,34029,4.0
+TRV00819,2026-08-28,2026-10-11,55,Male,Manali,India,Domestic,Budget,Flight,5,8,Confirmed,Debit Card,137968,0,0,137968,4.0
+TRV00545,2026-08-29,2026-12-17,18,Female,Kashmir,India,Domestic,Family,Train,5,2,Pending,Credit Card,77043,0,0,77043,3.0
+TRV00760,2026-08-30,2026-12-02,26,Male,Mumbai,India,Domestic,Adventure,Bus,5,10,Confirmed,Debit Card,111156,15,16673,94483,
+TRV00126,2026-09-02,2027-01-31,48,Female,Manali,India,Domestic,Couple,Flight,6,12,Confirmed,UPI,277240,10,27724,249516,5.0
+TRV00398,2026-09-03,2026-11-13,47,Male,Manali,India,Domestic,Budget,Train,3,4,Completed,Credit Card,65054,10,6505,58549,5.0
+TRV00785,2026-09-04,2027-02-07,40,Male,Paris,France,International,Couple,Car,2,12,Completed,Credit Card,241964,10,24196,217768,
+TRV00188,2026-09-05,2027-01-30,56,Female,Goa,India,Domestic,Luxury,Flight,1,6,Confirmed,Cash,29112,5,1456,27656,4.0
+TRV00711,2026-09-07,2026-12-30,42,Male,Kerala,India,Domestic,Luxury,Train,6,13,Completed,Debit Card,350970,10,35097,315873,2.0
+TRV00600,2026-09-08,2027-02-05,57,Male,Kerala,India,Domestic,Adventure,Flight,5,3,Completed,UPI,130106,0,0,130106,3.0
+TRV00957,2026-09-08,2027-01-07,58,Male,Maldives,Maldives,International,Budget,Car,5,14,Cancelled,Credit Card,293580,20,58716,234864,5.0
+TRV00833,2026-09-08,2026-11-12,21,Male,Goa,India,Domestic,Luxury,Flight,6,1,Pending,UPI,171540,10,17154,154386,5.0
+TRV00032,2026-09-08,2026-10-17,54,Female,Kashmir,India,Domestic,Budget,Car,4,2,Cancelled,Credit Card,61805,5,3090,58715,5.0
+TRV00252,2026-09-10,2027-01-30,48,Male,Thailand,Thailand,International,Adventure,Bus,3,4,Confirmed,UPI,95201,0,0,95201,4.0
+TRV00948,2026-09-11,2026-09-27,26,Female,Manali,India,Domestic,Budget,Train,5,1,Completed,Credit Card,143928,15,21589,122339,2.0
+TRV00477,2026-09-11,2026-10-22,35,Male,Kashmir,India,Domestic,Adventure,Train,1,10,Confirmed,Credit Card,23651,0,0,23651,
+TRV00832,2026-09-13,2026-09-30,54,Female,Andaman,India,Domestic,Luxury,Train,5,2,Completed,Cash,164039,5,8202,155837,4.0
+TRV00530,2026-09-13,2027-02-25,59,Female,Maldives,Maldives,International,Solo,Train,3,9,Completed,Net Banking,266674,10,26667,240007,5.0
+TRV00143,2026-09-13,2026-12-26,18,Female,London,United Kingdom,International,Solo,Flight,3,8,Cancelled,UPI,239149,10,23915,215234,
+TRV00039,2026-09-14,2026-12-15,62,Male,Kerala,India,Domestic,Luxury,Train,3,7,Completed,Debit Card,197391,0,0,197391,5.0
+TRV00391,2026-09-14,2026-11-20,18,Female,Thailand,Thailand,International,Family,Flight,3,7,Completed,Credit Card,201440,20,40288,161152,4.0
+TRV00270,2026-09-15,2026-10-12,24,Male,Switzerland,Switzerland,International,Solo,Bus,4,9,Completed,UPI,225054,15,33758,191296,
+TRV00020,2026-09-17,2027-02-11,33,Female,Kashmir,India,Domestic,Couple,Flight,2,14,Cancelled,UPI,83275,0,0,83275,4.0
+TRV00745,2026-09-17,2026-12-08,40,Female,Andaman,India,Domestic,Luxury,Flight,2,7,Completed,Net Banking,120149,10,12015,108134,
+TRV00213,2026-09-18,2026-10-23,18,Male,Maldives,Maldives,International,Luxury,Flight,6,3,Completed,Credit Card,611660,10,61166,550494,4.0
+TRV00974,2026-09-18,2026-11-08,47,Female,Kerala,India,Domestic,Budget,Bus,1,5,Cancelled,Debit Card,11203,5,560,10643,2.0
+TRV00514,2026-09-18,2026-10-24,40,Female,Thailand,Thailand,International,Adventure,Train,5,10,Confirmed,Credit Card,447988,0,0,447988,
+TRV00222,2026-09-20,2026-10-30,39,Male,Udaipur,India,Domestic,Solo,Flight,5,12,Cancelled,Debit Card,226890,15,34034,192856,4.0
+TRV00613,2026-09-21,2026-11-22,18,Male,Goa,India,Domestic,Solo,Flight,4,4,Pending,UPI,52968,15,7945,45023,5.0
+TRV00204,2026-09-22,2026-11-13,20,Male,Udaipur,India,Domestic,Luxury,Flight,5,8,Pending,Credit Card,125616,20,25123,100493,2.0
+TRV00743,2026-09-25,2026-11-11,40,Female,Maldives,Maldives,International,Family,Car,2,11,Pending,Net Banking,242041,10,24204,217837,5.0
+TRV00086,2026-09-26,2027-02-16,24,Female,Switzerland,Switzerland,International,Budget,Flight,1,6,Confirmed,UPI,80452,15,12068,68384,3.0
+TRV00382,2026-09-26,2027-03-03,32,Male,Andaman,India,Domestic,Budget,Flight,4,13,Confirmed,Credit Card,126122,15,18918,107204,2.0
+TRV00593,2026-09-27,2026-11-18,44,Male,Goa,India,Domestic,Couple,Train,5,2,Completed,UPI,156830,15,23524,133306,5.0
+TRV00837,2026-09-29,2027-02-07,38,Female,Kerala,India,Domestic,Adventure,Train,2,2,Pending,Credit Card,86995,10,8700,78295,4.0
+TRV00985,2026-09-30,2027-03-20,43,Male,Mumbai,India,Domestic,Luxury,Car,4,10,Confirmed,UPI,218808,10,21881,196927,4.0
+TRV00099,2026-09-30,2026-11-04,18,Female,Mumbai,India,Domestic,Couple,Train,4,12,Completed,UPI,111046,5,5552,105494,3.0
+TRV00298,2026-10-02,2026-10-11,27,Male,Udaipur,India,Domestic,Couple,Train,4,5,Confirmed,UPI,112704,10,11270,101434,2.0
+TRV00869,2026-10-02,2026-11-29,42,Male,Andaman,India,Domestic,Couple,Flight,1,2,Confirmed,Cash,40918,10,4092,36826,5.0
+TRV00046,2026-10-03,2026-10-15,29,Male,Bali,Indonesia,International,Adventure,Train,6,9,Confirmed,Credit Card,447135,10,44714,402421,4.0
+TRV00905,2026-10-03,2026-10-23,33,Male,Dubai,UAE,International,Adventure,Train,6,9,Confirmed,UPI,400898,0,0,400898,5.0
+TRV00630,2026-10-05,2026-12-02,51,Male,Udaipur,India,Domestic,Budget,Train,1,9,Completed,UPI,18238,20,3648,14590,4.0
+TRV00283,2026-10-05,2026-10-25,60,Female,Thailand,Thailand,International,Couple,Train,2,5,Completed,UPI,105243,20,21049,84194,4.0
+TRV00209,2026-10-07,2026-11-17,22,Male,Switzerland,Switzerland,International,Family,Train,3,12,Cancelled,Debit Card,328170,0,0,328170,4.0
+TRV00990,2026-10-09,2026-12-25,35,Female,Kashmir,India,Domestic,Family,Train,2,5,Completed,UPI,94426,0,0,94426,4.0
+TRV00722,2026-10-12,2027-03-26,65,Male,Udaipur,India,Domestic,Solo,Flight,5,9,Confirmed,Credit Card,122314,15,18347,103967,5.0
+TRV00495,2026-10-13,2026-12-12,28,Female,Bali,Indonesia,International,Solo,Car,5,9,Confirmed,UPI,447206,5,22360,424846,4.0
+TRV00784,2026-10-16,2027-01-26,42,Male,Andaman,India,Domestic,Luxury,Flight,5,8,Cancelled,Debit Card,178812,15,26822,151990,4.0
+TRV00741,2026-10-17,2026-10-27,19,Female,London,United Kingdom,International,Budget,Flight,1,1,Confirmed,Net Banking,75694,5,3785,71909,3.0
+TRV00115,2026-10-17,2027-04-10,49,Female,Andaman,India,Domestic,Couple,Flight,2,4,Completed,Credit Card,103630,15,15544,88086,4.0
+TRV00991,2026-10-17,2027-03-29,63,Female,Udaipur,India,Domestic,Luxury,Flight,1,4,Confirmed,UPI,44826,15,6724,38102,4.0
+TRV00310,2026-10-18,2026-12-26,43,Male,Kerala,India,Domestic,Solo,Train,1,2,Cancelled,Cash,26659,10,2666,23993,5.0
+TRV00606,2026-10-18,2026-12-03,27,Male,Udaipur,India,Domestic,Luxury,Flight,1,1,Confirmed,UPI,41976,15,6296,35680,5.0
+TRV00704,2026-10-19,2026-11-23,50,Female,Kashmir,India,Domestic,Budget,Car,1,1,Confirmed,Debit Card,18701,15,2805,15896,
+TRV00428,2026-10-21,2027-03-09,50,Female,Kerala,India,Domestic,Couple,Car,2,11,Confirmed,UPI,59096,10,5910,53186,2.0
+TRV00224,2026-10-21,2027-04-10,64,Male,London,United Kingdom,International,Luxury,Flight,2,14,Confirmed,Net Banking,382423,0,0,382423,
+TRV00952,2026-10-21,2026-12-11,56,Male,Jaipur,India,Domestic,Adventure,Car,3,4,Cancelled,Credit Card,70800,5,3540,67260,5.0
+TRV00747,2026-10-22,2026-12-10,29,Female,London,United Kingdom,International,Couple,Flight,3,5,Completed,Credit Card,168184,5,8409,159775,4.0
+TRV00074,2026-10-22,2026-12-20,21,Female,Mumbai,India,Domestic,Family,Bus,6,4,Confirmed,Net Banking,98881,5,4944,93937,4.0
+TRV00767,2026-10-23,2027-04-11,36,Female,Mumbai,India,Domestic,Budget,Train,1,5,Confirmed,Net Banking,23304,5,1165,22139,1.0
+TRV00780,2026-10-28,2026-12-27,29,Male,Paris,France,International,Couple,Flight,2,14,Confirmed,UPI,261016,10,26102,234914,
+TRV00063,2026-10-31,2026-11-25,31,Male,Bali,Indonesia,International,Family,Train,4,4,Confirmed,UPI,474096,10,47410,426686,1.0
+TRV00521,2026-11-02,2027-01-23,29,Male,Jaipur,India,Domestic,Luxury,Bus,4,11,Cancelled,Debit Card,123671,5,6184,117487,4.0
+TRV00427,2026-11-03,2027-03-11,61,Female,Thailand,Thailand,International,Solo,Car,6,1,Pending,Credit Card,235172,15,35276,199896,5.0
+TRV00904,2026-11-03,2027-03-12,34,Male,Manali,India,Domestic,Family,Train,1,10,Completed,Credit Card,45479,20,9096,36383,3.0
+TRV00533,2026-11-04,2027-01-27,18,Male,Goa,India,Domestic,Solo,Flight,4,11,Confirmed,UPI,121582,20,24316,97266,4.0
+TRV00278,2026-11-04,2026-12-31,41,Female,Maldives,Maldives,International,Luxury,Bus,6,6,Completed,Credit Card,992768,10,99277,893491,4.0
+TRV00590,2026-11-05,2027-02-04,50,Female,Dubai,UAE,International,Solo,Flight,3,2,Confirmed,UPI,223224,20,44645,178579,4.0
+TRV00028,2026-11-10,2027-02-26,23,Male,Bali,Indonesia,International,Luxury,Train,1,3,Confirmed,Debit Card,72621,0,0,72621,5.0
+TRV00167,2026-11-12,2027-02-24,26,Female,Mumbai,India,Domestic,Adventure,Bus,3,9,Pending,Net Banking,62422,20,12484,49938,3.0
+TRV00569,2026-11-14,2027-03-26,54,Female,Jaipur,India,Domestic,Adventure,Flight,1,6,Completed,UPI,31052,15,4658,26394,2.0
+TRV00138,2026-11-15,2027-01-04,47,Male,Kerala,India,Domestic,Couple,Flight,1,14,Confirmed,Cash,56231,5,2812,53419,
+TRV00719,2026-11-16,2027-05-11,40,Female,Thailand,Thailand,International,Solo,Flight,5,6,Confirmed,Credit Card,237838,20,47568,190270,5.0
+TRV00563,2026-11-19,2027-01-10,19,Female,Mumbai,India,Domestic,Solo,Flight,4,7,Confirmed,Credit Card,87114,20,17423,69691,5.0
+TRV00963,2026-11-19,2027-05-02,39,Male,Kerala,India,Domestic,Luxury,Train,5,7,Confirmed,Credit Card,163729,10,16373,147356,
+TRV00271,2026-11-20,2027-04-19,61,Male,Mumbai,India,Domestic,Solo,Flight,1,11,Cancelled,Net Banking,28945,5,1447,27498,2.0
+TRV00549,2026-11-20,2027-05-12,43,Male,Goa,India,Domestic,Budget,Train,3,8,Confirmed,Debit Card,72413,10,7241,65172,4.0
+TRV00783,2026-11-22,2027-04-03,42,Male,Kerala,India,Domestic,Luxury,Train,5,10,Confirmed,UPI,109739,15,16461,93278,5.0
+TRV00712,2026-11-22,2027-01-13,44,Male,Udaipur,India,Domestic,Adventure,Bus,5,12,Confirmed,Cash,205444,5,10272,195172,3.0
+TRV00108,2026-11-23,2027-03-09,52,Female,Kashmir,India,Domestic,Budget,Flight,6,7,Confirmed,UPI,178032,0,0,178032,
+TRV00516,2026-11-23,2027-02-18,35,Female,Thailand,Thailand,International,Couple,Flight,5,9,Completed,Credit Card,280541,10,28054,252487,3.0
+TRV00048,2026-11-23,2027-01-09,62,Male,Maldives,Maldives,International,Budget,Flight,1,8,Completed,UPI,96116,10,9612,86504,4.0
+TRV00668,2026-11-27,2027-03-30,61,Male,Jaipur,India,Domestic,Adventure,Flight,5,6,Cancelled,Debit Card,202156,5,10108,192048,4.0
+TRV00059,2026-11-27,2027-03-29,18,Male,Andaman,India,Domestic,Solo,Train,1,5,Pending,Debit Card,27748,10,2775,24973,4.0
+TRV00206,2026-11-28,2027-02-11,64,Male,Jaipur,India,Domestic,Family,Bus,2,12,Confirmed,UPI,69065,5,3453,65612,4.0
+TRV00134,2026-11-29,2027-01-14,39,Male,Goa,India,Domestic,Solo,Flight,6,10,Cancelled,UPI,160555,10,16056,144499,5.0
